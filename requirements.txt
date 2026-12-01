@@ -1,0 +1,7 @@
+transformers>=4.44
+accelerate
+sentencepiece
+protobuf
+pandas
+matplotlib
+scikit-learn
