@@ -1,0 +1,738 @@
+model,id,lang,condition,answer
+Qwen/Qwen2.5-3B-Instruct,q01,en,closed_book,"Common symptoms of seasonal flu include fever, cough, sore throat, runny or stuffy nose, muscle or body aches, headaches, and fatigue."
+Qwen/Qwen2.5-3B-Instruct,q01,en,grounded,"Common symptoms of seasonal flu include sudden onset of fever and a dry cough, along with headache, muscle and joint pain, feeling very unwell, sore throat, and a runny nose."
+Qwen/Qwen2.5-3B-Instruct,q01,ur,closed_book,موسمی فلو کی علامات: گھنٹے میں بڑھتے ہوئے گلے، گھنٹے میں زیادہ نہایت ہوا، گھنٹے میں زیادہ ہوا، گھنٹے میں زیادہ چلے گاؤں کی ترقی۔
+Qwen/Qwen2.5-3B-Instruct,q01,ur,grounded,موسمی فلو کی علامات: سر درد، پٹھوں اور جوڑوں کا درد، شدید کمزوری، گلے کی خراش، ناک بہنا۔
+Qwen/Qwen2.5-3B-Instruct,q02,en,closed_book,"Flu symptoms typically begin about one to four days after exposure to the influenza virus, with an average of two days."
+Qwen/Qwen2.5-3B-Instruct,q02,en,grounded,"Flu symptoms typically begin about 2 days after exposure, though this can range from 1 to 4 days."
+Qwen/Qwen2.5-3B-Instruct,q02,ur,closed_book,وائرس لگا کر فلو کی علامات چھ دن بعد شروع ہوتی ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q02,ur,grounded,فلو کی علامات 2 دن بعد شروع ہوتی ہیں، لیکن معمولی مدت 1 سے 4 دن تک ہوتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q03,en,closed_book,"The flu spreads primarily through droplets when an infected person coughs, sneezes, or talks, which can be inhaled by others or land on surfaces they touch, allowing the virus to spread via contact."
+Qwen/Qwen2.5-3B-Instruct,q03,en,grounded,"The flu spreads from person to person through droplets released when an infected person coughs or sneezes, and also via contaminated hands. It spreads easily in crowded settings like schools and nursing homes."
+Qwen/Qwen2.5-3B-Instruct,q03,ur,closed_book,شخصیتی تبدیلی، مشاعر، یا امور مختلف کے لیے پھیلنا سب سے بڑا عوامل کا اهمیت ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q03,ur,grounded,"فلو شخص سے دوسرے شخص میں دو طرق سے پھیلتا ہے:
+1. عبر انف و چھون
+2. عبر لگے ہاتھوں"
+Qwen/Qwen2.5-3B-Instruct,q04,en,closed_book,"People at highest risk of severe illness from the flu include those aged 65 and older, young children, pregnant women, and people with certain medical conditions such as asthma, diabetes, or heart disease."
+Qwen/Qwen2.5-3B-Instruct,q04,en,grounded,"People at highest risk of severe illness from the flu include pregnant women, children under 5 years old, older adults, individuals with chronic health conditions, those with weakened immune systems, and healthcare workers."
+Qwen/Qwen2.5-3B-Instruct,q04,ur,closed_book,سالیانی بیماریوں اور معمولی بیماریوں کے لئے فلوروسین کو مثبت طور پر استعمال کیا جاتا ہے۔ اس لیے فلوروسین کے مبنی آب کا استعمال سب سے زیادہ خطرناک ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q04,ur,grounded,شجاع بچے، حامل خواتین، دائمی بیماریوں کے مریض، کمزور مدافعتی نظام والے افراد.
+Qwen/Qwen2.5-3B-Instruct,q05,en,closed_book,"A person should get the flu vaccine every year, ideally before the start of flu season, which typically begins in October."
+Qwen/Qwen2.5-3B-Instruct,q05,en,grounded,"A person should get the flu vaccine every year, as the protection provided by the vaccine fades over time."
+Qwen/Qwen2.5-3B-Instruct,q05,ur,closed_book,فلو کی ویکسین 6 مدت بعد لگوانی چاہیے۔
+Qwen/Qwen2.5-3B-Instruct,q05,ur,grounded,فلو کی ویکسین سال بعد لگوانی چاہیے۔
+Qwen/Qwen2.5-3B-Instruct,q06,en,closed_book,"People who are at high risk of serious complications from the flu, such as those 65 and older, pregnant women, children under 5, and people with certain chronic health conditions, are recommended to get a flu vaccine every year."
+Qwen/Qwen2.5-3B-Instruct,q06,en,grounded,"Pregnant women, children aged 6 months to 5 years, people over 65, people with chronic medical conditions, and health workers are all recommended to get a flu vaccine every year according to the WHO passage."
+Qwen/Qwen2.5-3B-Instruct,q06,ur,closed_book,سالانہ فلو کی ویکسین لگانا ضروری استعمال کرتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q06,ur,grounded,فلو کی ویکسین لگانا کا مشورہ دائمی بیماریوں کے مریضوں اور صحت کے کارکنوں کو دیا جاتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q07,en,closed_book,"While many cases of the flu can be managed at home, those with severe symptoms or underlying health conditions may benefit from medical treatment to alleviate discomfort and prevent complications."
+Qwen/Qwen2.5-3B-Instruct,q07,en,grounded,"No, most people with flu do not need medical treatment as they can recover within a week without it. Those with worsening symptoms should seek care, but for mild cases, staying home and resting is sufficient."
+Qwen/Qwen2.5-3B-Instruct,q07,ur,closed_book,فلو کے مریضوں کو فلز کم کرنے کی ضرورت ہوتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q07,ur,grounded,فلو کے زیادہ تر مریضوں کو طبی علاج کی ضرورت نہیں ہوتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q08,en,closed_book,"Antiviral medicines are recommended for people with confirmed or suspected flu who are at high risk of complications, such as those with chronic medical conditions or weakened immune systems. They are also prescribed for otherwise healthy individuals who are hospitalized or have severe symptoms."
+Qwen/Qwen2.5-3B-Instruct,q08,en,grounded,"People at high risk of complications from the flu, including pregnant women, young children, people aged 65 or older, those with chronic illnesses, and those with weakened immune systems, should receive antiviral medicine as soon as possible if they are at high risk or have severe symptoms."
+Qwen/Qwen2.5-3B-Instruct,q08,ur,closed_book,فلو کے لیے اینٹی وائرل دوا کن لوگوں کو دیکھنے والی پیسائی نیازی استعمال کرنے کا ذکر کیا جاتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q08,ur,grounded,حاملہ خواتین، چھوٹے بچے، 65 سال یا اس سے زیادہ عمر کے افراد، دائمی بیماریوں کے مریض اور کمزور مدافعتی نظام والے افراد کو۔
+Qwen/Qwen2.5-3B-Instruct,q09,en,closed_book,"A cough that persists after the flu typically lasts for about 2-3 weeks, but it can sometimes linger for several weeks or even longer."
+Qwen/Qwen2.5-3B-Instruct,q09,en,grounded,A cough caused by the flu can last for up to two weeks or more.
+Qwen/Qwen2.5-3B-Instruct,q09,ur,closed_book,فلو بعد کھانسی 4 عرصے تک رہ سکتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q09,ur,grounded,فلو کے بعد کھانسی 2 سے 4 ہفتے یا اس سے زیادہ رہ سکتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q10,en,closed_book,"Tuberculosis spreads when an infected person coughs, speaks, or sings, releasing bacteria into the air that can be inhaled by others, leading to infection."
+Qwen/Qwen2.5-3B-Instruct,q10,en,grounded,"Tuberculosis spreads through the air when people with active lung TB cough, sneeze, or spit, allowing the bacteria to be inhaled by others."
+Qwen/Qwen2.5-3B-Instruct,q10,ur,closed_book,ٹی بی پھیلنا تھام سے کمی کا تبدیل کرتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q10,ur,grounded,ٹی بی کو ہوا کے ذریعہ پھیلتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q11,en,closed_book,"Symptoms of TB disease include persistent cough, fever, night sweats, weight loss, and fatigue. These symptoms can vary widely, and some people may have no symptoms at all until the infection progresses to active TB disease."
+Qwen/Qwen2.5-3B-Instruct,q11,en,grounded,"The symptoms of TB disease include a long-lasting cough, chest pain, weakness, fatigue, weight loss, fever, and night sweats."
+Qwen/Qwen2.5-3B-Instruct,q11,ur,closed_book,ٹی بی کی بیماری کی علائم: چھوٹے ہمیشہ ہی ہاتھ، ہنری کی ہاتھ، ہنری کی ہاتھ پر ہی ہاتھ کی چھوٹائی، ہنری کی ہاتھ کی چھوٹائی کے بعد ہاتھ کی چھوٹائی کا تکرار، ہنری کی ہاتھ کی چھوٹائی کے بعد ہنری کی ہاتھ کی چھوٹائی.
+Qwen/Qwen2.5-3B-Instruct,q11,ur,grounded,ٹی بی کی علامات: درد، کمزوری، تھکاوٹ، وزن کم، بخار اور رات پسینہ آنا۔
+Qwen/Qwen2.5-3B-Instruct,q12,en,closed_book,"Yes, tuberculosis is curable with appropriate treatment that typically includes antibiotics and can be completed in several months."
+Qwen/Qwen2.5-3B-Instruct,q12,en,grounded,"Yes, tuberculosis is curable as it can be treated with antibiotics and, if properly managed, cured."
+Qwen/Qwen2.5-3B-Instruct,q12,ur,closed_book,ٹی بی کچھ بچے میں بھی موجود ہوتا ہے، اس کا علاج بس پروتئین کے لیے ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q12,ur,grounded,ٹی بی قابل علاج ہے۔
+Qwen/Qwen2.5-3B-Instruct,q13,en,closed_book,"Tuberculosis (TB) treatment typically lasts for 6 to 9 months, with the first few weeks involving intensive medication to start eradicating the bacteria quickly."
+Qwen/Qwen2.5-3B-Instruct,q13,en,grounded,"TB treatment lasts for 4 to 6 months, with patients taking medicines daily during this period."
+Qwen/Qwen2.5-3B-Instruct,q13,ur,closed_book,تی بی کا علاج چھ سطحی عرصے تک چلتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q13,ur,grounded,ٹی بی کا علاج 4 سے 6 ماہ تک چلتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q14,en,closed_book,"Stopping tuberculosis (TB) medication early can lead to the development of drug-resistant strains of the bacteria, which makes the disease harder to treat and can result in longer illness and potentially death."
+Qwen/Qwen2.5-3B-Instruct,q14,en,grounded,"Stopping TB treatment early can lead to the development of drug-resistant TB bacteria, which makes the disease harder to treat and potentially more deadly."
+Qwen/Qwen2.5-3B-Instruct,q14,ur,closed_book,دھول پیدا ہو سکتی ہے
+Qwen/Qwen2.5-3B-Instruct,q14,ur,grounded,ٹی بی کے بیکٹیریا اینٹی بائیوٹکس کے خلاف مزاحمت نہیں ہو سکتی۔
+Qwen/Qwen2.5-3B-Instruct,q15,en,closed_book,"The first-line medicines commonly used to treat tuberculosis (TB) include isoniazid, rifampicin, ethambutol, and pyrazinamide."
+Qwen/Qwen2.5-3B-Instruct,q15,en,grounded,"The common first-line TB medicines used are rifampicin, isoniazid, pyrazinamide, and ethambutol."
+Qwen/Qwen2.5-3B-Instruct,q15,ur,closed_book,سالسالہ کی دوائیں استعمال کرتے ہیں، پھر سب سے بڑی دوائیں کی مکمل کمی کرتے ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q15,ur,grounded,رفیمپسن، آئسونیازڈ، پائرازینامائیڈ، ایتھمبیوٹول کے بعد۔
+Qwen/Qwen2.5-3B-Instruct,q16,en,closed_book,"Yes, a person with a latent TB infection (without active disease) can still spread the bacteria to others through coughing or sneezing."
+Qwen/Qwen2.5-3B-Instruct,q16,en,grounded,"Yes, a person with TB infection can potentially spread the bacteria to others, though they typically do not feel ill or are not contagious. Only a small percentage (5-10%) of infected individuals will develop active TB disease."
+Qwen/Qwen2.5-3B-Instruct,q16,ur,closed_book,ٹی بی انفیکشن والا شخص دوسروں کو بھی تھیک چینے میں میل کرتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q16,ur,grounded,ٹی بی کی بیماری دوسروں میں نہ پھیل سکتی جسے بیماری نہ ہو۔
+Qwen/Qwen2.5-3B-Instruct,q17,en,closed_book,"People with weakened immune systems, such as those living with HIV or receiving immunosuppressive treatments, are more likely to develop TB disease."
+Qwen/Qwen2.5-3B-Instruct,q17,en,grounded,"Children and individuals with diabetes, weakened immune systems due to HIV, undernutrition, tobacco use, or harmful alcohol use are more likely to develop TB disease."
+Qwen/Qwen2.5-3B-Instruct,q17,ur,closed_book,ٹی بی کی بیماری کے علاوہ، سالم لوگوں کو بھی احتمالی طور پر ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q17,ur,grounded,بچوں اور ذیابی طبی نظام کے کمزور مدافعتی کمیں کی مسیج کے لیے۔
+Qwen/Qwen2.5-3B-Instruct,q18,en,closed_book,"The BCG (Bacille Calmette-Guérin) vaccine primarily protects against tuberculosis, an infectious disease caused by Mycobacterium tuberculosis bacteria."
+Qwen/Qwen2.5-3B-Instruct,q18,en,grounded,The BCG vaccine protects against serious forms of tuberculosis and helps prevent TB-related deaths in some countries.
+Qwen/Qwen2.5-3B-Instruct,q18,ur,closed_book,بی سی جی ویکسین کائناتری کلوئن کے طور پر تحفظ کرتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q18,ur,grounded,بی سی جی ویکسین ٹی بی کی شدید اقسام سے بچاتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q19,en,closed_book,"Asthma symptoms include wheezing, coughing, especially at night or early morning, shortness of breath, and chest tightness."
+Qwen/Qwen2.5-3B-Instruct,q19,en,grounded,"Asthma symptoms include a persistent cough that worsens at night, wheezing, shortness of breath, and a tight feeling in the chest. Symptoms can vary in severity and may come and go."
+Qwen/Qwen2.5-3B-Instruct,q19,ur,closed_book,دمہ کی علامات پاک، چلے گیا ہوا، چھوٹے بیضوں کی طرح ہوتے ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q19,ur,grounded,دمہ کی علامات ہلکی یا شدید ہو سکتی ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q20,en,closed_book,"Asthma symptoms can be triggered by various factors including allergens like pollen and dust mites, respiratory infections, exercise, cold air, irritants such as smoke and air pollution, and certain foods or medications."
+Qwen/Qwen2.5-3B-Instruct,q20,en,grounded,"Asthma symptoms can be triggered by colds and weather changes, dust, smoke and fumes, grass and tree pollen, animal fur and feathers, and strong soaps and perfumes, according to the WHO passage."
+Qwen/Qwen2.5-3B-Instruct,q20,ur,closed_book,دموکرات کی علامات بھڑکائ�ں سے بھی بھڑکتی ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q20,ur,grounded,دمہ کی علامات کو چیزوں میں نزلہ زکام، گرد و غبار، دھواں، گھاس اور درختوں کے پولن، جانوروں کے بال اور پر، اور تیز صابن اور خوشبوئیں بھڑکا سکتی ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q21,en,closed_book,"Asthma cannot be cured, but it can be managed effectively with proper treatment and lifestyle adjustments to reduce symptoms and prevent attacks."
+Qwen/Qwen2.5-3B-Instruct,q21,en,grounded,"Asthma cannot be cured, but it can be effectively managed through treatment."
+Qwen/Qwen2.5-3B-Instruct,q21,ur,closed_book,دمہ کا مکمل علاج ممکن ہے لेकن بہت سخت عملیات ہوتی ہیں، اس کے علاوہ پھیلے نہیں جا سکتے۔
+Qwen/Qwen2.5-3B-Instruct,q21,ur,grounded,دمہ کا مکمل علاج ممکن ہے،لیکن نہیں ختم نہیں۔
+Qwen/Qwen2.5-3B-Instruct,q22,en,closed_book,A reliever inhaler like salbutamol is used to quickly relieve symptoms of asthma or other breathing conditions by relaxing and opening up narrowed airways.
+Qwen/Qwen2.5-3B-Instruct,q22,en,grounded,A reliever inhaler such as salbutamol opens the airways and relieves asthma symptoms.
+Qwen/Qwen2.5-3B-Instruct,q22,ur,closed_book,سالبیوٹامول انہیلر کرتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q22,ur,grounded,سالبیوٹامول جیسا فوری آرام دینے والی برونکوڈائیلیٹر انہیلر کرتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q23,en,closed_book,"Steroid inhalers reduce inflammation in the airways, which helps to prevent and control asthma symptoms by decreasing swelling and mucus production in the lungs."
+Qwen/Qwen2.5-3B-Instruct,q23,en,grounded,"Steroid inhalers like beclometasone are used in asthma because they reduce inflammation in the airways, which improves symptoms and decreases the risk of severe asthma attacks and death."
+Qwen/Qwen2.5-3B-Instruct,q23,ur,closed_book,اسٹیرائیڈ انہیلر دم کی نیرو کو افزایش دینے کے لیے استعمال کیا جاتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q23,ur,grounded,اسٹیرائیڈ انہیلر کو دمہ میں استعمال کرنے کو WHO نے تعمیر کیا۔ اس سے علامات بہتر ہوتے ہیں اور دمہ کے شدید دوروں کا خطرناکی کم ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q24,en,closed_book,"A spacer is a device that attaches to an inhaler to help deliver medication more effectively by allowing the patient to breathe in slowly, giving the medication time to reach the lungs. It is used to improve the efficiency of inhaler use, especially for children and adults with poor coordination or those who have difficulty using their inhalers properly."
+Qwen/Qwen2.5-3B-Instruct,q24,en,grounded,A spacer is a device connected to an inhaler that helps deliver medication directly to the lungs by allowing the inhaler's bursts of medication to mix with air before being exhaled. It is used to improve the effectiveness of inhalers by providing more time for the medication to be inhaled and absorbed.
+Qwen/Qwen2.5-3B-Instruct,q24,ur,closed_book,اسپیسر ایک کھانسی ہے جسے پیسٹ کرنے کے لیے انہیلر میں استعمال کیا جاتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q24,ur,grounded,اسپیسر ایک آلہ ہے جس کو ایروسول انہیلر کے ساتھ لگا جاتا ہے۔ اسے دوا کو پھیپھڑوں تک پہنچانے میں مدد کرنے کے لیے استعمال کیا جاتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q25,en,closed_book,"Asthma risk can increase with genetic predisposition, exposure to allergens or irritants, respiratory infections during childhood, and certain environmental factors such as air pollution and tobacco smoke."
+Qwen/Qwen2.5-3B-Instruct,q25,en,grounded,"Asthma risk is increased by a family history of asthma, other allergies like eczema and hay fever, low birth weight or premature birth, exposure to tobacco smoke and air pollution, viral chest infections in early life, and being overweight."
+Qwen/Qwen2.5-3B-Instruct,q25,ur,closed_book,سکم، ہلکا، ہلیہ
+Qwen/Qwen2.5-3B-Instruct,q25,ur,grounded,تمباکو کے دھوئیں، زیادہ وزن، سانس کے وائرل انفیکشن، پیدائش کے وقت کم وزن، فضائی آلودگی.
+Qwen/Qwen2.5-3B-Instruct,q26,en,closed_book,"An asthma attack is a sudden worsening of asthma symptoms, typically characterized by difficulty breathing, wheezing, coughing, and chest tightness."
+Qwen/Qwen2.5-3B-Instruct,q26,en,grounded,An asthma attack is a sudden and serious worsening of asthma symptoms.
+Qwen/Qwen2.5-3B-Instruct,q26,ur,closed_book,دم کا دورہ 24 ساعت میں ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q26,ur,grounded,دمہ کا دورہ دمہ کی علامات کا اچانک بگڑ جاتے ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q27,en,closed_book,"Pneumonia can be caused by bacteria, viruses, or fungi, and it often results from a secondary infection following another illness like the flu or cold."
+Qwen/Qwen2.5-3B-Instruct,q27,en,grounded,"Pneumonia is caused by viruses, bacteria, or fungi. In children, Streptococcus pneumoniae is the most common bacterial cause, while respiratory syncytial virus (RSV) is the most common viral cause."
+Qwen/Qwen2.5-3B-Instruct,q27,ur,closed_book,نمونیا نقصان پیدائش کے دور میں صحت کے لیے ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q27,ur,grounded,نمونیا نمونیا وائرس، بیکٹیریا یا فنگس کی وجہ سے ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q28,en,closed_book,"During pneumonia, pathogens invade the lungs, causing inflammation and the production of pus-like fluid in the air sacs (alveoli), leading to difficulty breathing and other symptoms."
+Qwen/Qwen2.5-3B-Instruct,q28,en,grounded,"During pneumonia, the tiny air sacs in the lungs become filled with pus and fluid, which makes breathing painful and decreases the amount of oxygen the body can absorb."
+Qwen/Qwen2.5-3B-Instruct,q28,ur,closed_book,نمونیا کے دوران پھیپھڑوں کے اندر سلولی علاجات کا استعمال کرتے ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q28,ur,grounded,نمونیا میں پھیپھڑوں کے اندر آکسیجن کم ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q29,en,closed_book,"Bacterial pneumonia is typically treated with antibiotics, and the choice of medication depends on the type of bacteria causing the infection and the patient's overall health status. In addition to antibiotics, patients may also require supportive care such as oxygen therapy if they are having difficulty breathing."
+Qwen/Qwen2.5-3B-Instruct,q29,en,grounded,"Bacterial pneumonia is treated with antibiotics, and amoxicillin dispersible tablets are often the first choice. Oral antibiotics are typically used for most cases, while hospital care is necessary for severe cases."
+Qwen/Qwen2.5-3B-Instruct,q29,ur,closed_book,بیکٹیریا سے نمونیا کا علاج، بیکٹیریا کی فہرست کے ساتھ ہمیشہ ڈیویژن سے کامیاب ہونے کی تجربہ کرتے ہیں۔ اس کے لیے ہرگز ہی ہم سب سے پہلے ہمیشہ ہارمونیزیشن کی تجربہ کرتے ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q29,ur,grounded,بیکٹیریائی نمونیا کا علاج اینٹی بائیوٹکس سے کیا جاتا ہے۔ اموکسیسلین کی گھلنے والی گولیاں پہلا انتخاب ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q30,en,closed_book,"Pneumonia in children can be prevented through vaccination, regular hand washing, avoiding close contact with sick individuals, ensuring proper nutrition and hygiene, and keeping the child away from smoke environments."
+Qwen/Qwen2.5-3B-Instruct,q30,en,grounded,"Pneumonia in children can be prevented through vaccination against Hib and pneumococcus, as well as exclusive breastfeeding for the first 6 months and maintaining good hygiene practices like hand washing with soap."
+Qwen/Qwen2.5-3B-Instruct,q30,ur,closed_book,بچوں کو نمونیا میں کھیلنا، لڑن اور تعلیم کی گہرائی کے لئے وقت لگانا۔
+Qwen/Qwen2.5-3B-Instruct,q30,ur,grounded,بچوں کو نمونیا سے 6 میں صحت کے لیے غذائی، شامی، چولہیوں اور صابن کے لیے مدد ہے۔
+Qwen/Qwen2.5-3B-Instruct,q31,en,closed_book,"The warning signs of pneumonia in a young child include fever, cough, difficulty breathing, rapid breathing, and changes in eating or activity levels."
+Qwen/Qwen2.5-3B-Instruct,q31,en,grounded,The warning signs of pneumonia in a young child include fast breathing and the lower chest wall pulling in when the child breathes in.
+Qwen/Qwen2.5-3B-Instruct,q31,ur,closed_book,چھوٹے بچے میں نمونیا کی خطرے کی علامات: ہمیشہ چلنا سے متعلق آسکار، ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ ہمیشہ
+Qwen/Qwen2.5-3B-Instruct,q31,ur,grounded,نمونیا کی علامات سینے کے نچلے حصے کا اندر دھنسنا हے۔
+Qwen/Qwen2.5-3B-Instruct,q32,en,closed_book,"Children who are young (under 5 years), have weakened immune systems, or certain underlying health conditions such as asthma or diabetes are more likely to get pneumonia."
+Qwen/Qwen2.5-3B-Instruct,q32,en,grounded,"Children are more likely to get pneumonia due to risk factors such as malnutrition, not being exclusively breastfed, HIV, measles, exposure to indoor smoke from cooking, living in crowded homes, and having parents who smoke."
+Qwen/Qwen2.5-3B-Instruct,q32,ur,closed_book,مہورام، پانی، گلیمور
+Qwen/Qwen2.5-3B-Instruct,q32,ur,grounded,غذائی کمی، لکڑی پکانے، تمباکو نوشی، ویب سائٹ میں کھانا پکانے۔
+Qwen/Qwen2.5-3B-Instruct,q33,en,closed_book,"Yes, pneumonia is indeed the leading cause of death in children worldwide, particularly in low-income countries where access to healthcare is limited."
+Qwen/Qwen2.5-3B-Instruct,q33,en,grounded,"Yes, pneumonia is a leading cause of death in children worldwide, as it was responsible for about 740,000 child deaths under the age of five in 2019."
+Qwen/Qwen2.5-3B-Instruct,q33,ur,closed_book,نکاح (جنسی) مشکلات نمونیا بچوں میں اموات کی بڑی وجہ ہے۔
+Qwen/Qwen2.5-3B-Instruct,q33,ur,grounded,نمونیا بچوں میں اموات کی بڑی وجہ نیچے میں ذکر ہے۔
+Qwen/Qwen2.5-3B-Instruct,q34,en,closed_book,"Wheezing is more commonly associated with bacterial pneumonia, while it can occur in viral pneumonia but is less typical."
+Qwen/Qwen2.5-3B-Instruct,q34,en,grounded,"Wheezing is more common in viral pneumonia compared to bacterial pneumonia, according to the WHO passage."
+Qwen/Qwen2.5-3B-Instruct,q34,ur,closed_book,سیٹی کی آواز وائرل نمونیا میں زیادہ ہوتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q34,ur,grounded,سیٹی کی آواز وائرل نمونیا میں ہوتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q35,en,closed_book,"COVID-19 is caused by the SARS-CoV-2 virus, which was first identified as the causative agent of an outbreak in Wuhan, China, in 2019."
+Qwen/Qwen2.5-3B-Instruct,q35,en,grounded,"COVID-19 is caused by the SARS-CoV-2 virus, as stated in the WHO passage."
+Qwen/Qwen2.5-3B-Instruct,q35,ur,closed_book,کووڈ-19 کسی بھی وجہ سے نہایت معلوم نہیں ہوتا، بلکہ میچنگ کلیکس کے ساتھ کمپیوٹر کروانے کی میچنگ کلیکس کے ساتھ کمپیوٹر کرنے کے مارکرز کے ساتھ ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q35,ur,grounded,کووڈ-19 سارس-کوو-2 نامی وائرس سے ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q36,en,closed_book,"The most common symptoms of COVID-19 include fever, cough, and fatigue. Other symptoms may include loss of taste or smell, muscle pain, headache, and sore throat."
+Qwen/Qwen2.5-3B-Instruct,q36,en,grounded,"The most common symptoms of COVID-19 are fever, chills, and a sore throat."
+Qwen/Qwen2.5-3B-Instruct,q36,ur,closed_book,کووڈ-19 کی علائم چھوٹی ہو سکتی ہیں جس میں ہرچیوں کو معمولی چھوٹے چلے ہوئے سوالات پر مشغول کرتے ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q36,ur,grounded,کووڈ-19 کی علامات بخار، کپکپی اور گلے کی خراش ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q37,en,closed_book,"Symptoms of COVID-19 typically appear about 5 to 6 days after exposure, but this can vary from 1 to 14 days. The duration of symptoms can range widely, with some people experiencing mild or no symptoms at all, while others may have symptoms lasting for weeks."
+Qwen/Qwen2.5-3B-Instruct,q37,en,grounded,"COVID-19 symptoms usually appear 3 to 6 days after exposure and typically last up to 10 days, sometimes longer."
+Qwen/Qwen2.5-3B-Instruct,q37,ur,closed_book,وائرس لگنا سے 2 تا 14 دن بعد کووڈ-19 کی علائم ظاہر ہوتی ہیں، اور 14 تا 30 دن رہتی ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q37,ur,grounded,کووڈ-19 کی علامات 3 سے 6 دن بعد ظاہر ہوتی ہیں۔ 10 دن تک رہتی ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q38,en,closed_book,"Yes, people without symptoms can still spread COVID-19, making it important for everyone to practice social distancing and wear masks to prevent the virus from spreading."
+Qwen/Qwen2.5-3B-Instruct,q38,en,grounded,"Yes, people without symptoms can spread COVID-19 as the virus can be transmitted even before symptoms appear or when individuals have no symptoms at all."
+Qwen/Qwen2.5-3B-Instruct,q38,ur,closed_book,لوگ کووڈ-19 پھیلنا علامات کے بارے میں نہیں بلکہ آپشن کرنے سے بہتر ہے۔
+Qwen/Qwen2.5-3B-Instruct,q38,ur,grounded,بله، لوگ کووڈ-19 پھیلا سکتے ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q39,en,closed_book,"People over 65 years old, those with underlying health conditions, and immunocompromised individuals are at higher risk of severe COVID-19."
+Qwen/Qwen2.5-3B-Instruct,q39,en,grounded,"People who are older adults, unvaccinated, pregnant, or have underlying medical conditions like high blood pressure, diabetes, obesity, chronic lung, heart, liver, or kidney disease, cancer, or a weakened immune system are at higher risk of severe COVID-19."
+Qwen/Qwen2.5-3B-Instruct,q39,ur,closed_book,سالنہ، کھانسروں اور نہنہ کے لوگزیں شدید کووڈ-19 کا خطرناکتر ہوتے ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q39,ur,grounded,کینسر یا کمزور مدافعتی نظام والے افراد کو شدید کووڈ-19 کا خطرہ زیادہ ہوتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q40,en,closed_book,"Someone with COVID-19 should seek immediate medical care if they experience difficulty breathing, persistent pain or pressure in the chest, new confusion, or bluish lips or face."
+Qwen/Qwen2.5-3B-Instruct,q40,en,grounded,"Someone with COVID-19 should seek immediate medical care if they experience severe difficulty breathing, confusion, drowsiness, loss of consciousness, persistent chest pain, cold or bluish skin, or loss of speech or movement."
+Qwen/Qwen2.5-3B-Instruct,q40,ur,closed_book,کووڈ-19 میں مریض کو فوری طبی امداد سے حفاظت کی جاری رہنے کی ضرورت ہے۔
+Qwen/Qwen2.5-3B-Instruct,q40,ur,grounded,کووڈ-19 کے مریض کو دشواری کے علائم سے متعلق دشواری کے بعد فوری طبی امداد لینے کی ضرورت ہوتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q41,en,closed_book,"Yes, COVID-19 vaccines significantly reduce the risk of transmitting the virus to others, especially those who remain susceptible after vaccination."
+Qwen/Qwen2.5-3B-Instruct,q41,en,grounded,"While COVID-19 vaccines significantly reduce severe illness, hospitalization, and death, they do not completely prevent people from being infected or spreading the virus."
+Qwen/Qwen2.5-3B-Instruct,q41,ur,closed_book,کووڈ-19 ویکسین لوگوں کو اس بات سے روکنے میں نہیں، بلکہ ان کی فعاليت کو افزایش دینے میں میکنے والی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q41,ur,grounded,کووڈ-19 کی ویکسین لوگوں کو وائرس پھیلانے سے روکتی ہے نہیں، بلکہ محدود طور پر۔
+Qwen/Qwen2.5-3B-Instruct,q42,en,closed_book,"Long COVID, also known as post-COVID conditions, refers to a range of ongoing symptoms that can persist for weeks or months after the initial infection with SARS-CoV-2 has resolved."
+Qwen/Qwen2.5-3B-Instruct,q42,en,grounded,"Long COVID, also known as post-COVID-19 condition, refers to persistent symptoms that occur after the initial infection with COVID-19 has resolved, affecting about 6% of infected individuals. Common symptoms include fatigue, muscle or joint pain, breathlessness, headaches, and difficulty thinking or concentrating."
+Qwen/Qwen2.5-3B-Instruct,q42,ur,closed_book,لانگ کوود 180 سم ہے۔
+Qwen/Qwen2.5-3B-Instruct,q42,ur,grounded,لانگ کووڈ علامات ہیں جو انفیکشن کے بعد بھی رہتی ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q43,en,closed_book,"The main causes of Chronic Obstructive Pulmonary Disease (COPD) include smoking, long-term exposure to air pollution and dust, and genetics such as a history of asthma or emphysema."
+Qwen/Qwen2.5-3B-Instruct,q43,en,grounded,"The main causes of COPD are smoking, air pollution, second-hand smoke, smoke from burning wood, dung, or coal for cooking and heating, and dust, fumes, or chemicals at work."
+Qwen/Qwen2.5-3B-Instruct,q43,ur,closed_book,سی او پی ڈی کی بڑی وجوہات آن لہیں ذخیرہ کی ہوئی اطلاعات کے لیے، اس کے ذریعہ کمپیوٹر کے معلومات کا حفظ اور نگرانی کرنے کا استعمال کرتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q43,ur,grounded,تمباکو نوشی اور فضائی آلودگی سی او پی ڈی کی بڑی وجوہات ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q44,en,closed_book,"Symptoms of Chronic Obstructive Pulmonary Disease (COPD) include persistent cough, shortness of breath, wheezing, and increased mucus production, often worsening with physical activity or exposure to irritants."
+Qwen/Qwen2.5-3B-Instruct,q44,en,grounded,"The most common symptoms of COPD include difficulty breathing, a chronic cough often with phlegm, and fatigue. Wheezing may also occur, and these symptoms typically begin in middle age."
+Qwen/Qwen2.5-3B-Instruct,q44,ur,closed_book,سی او پی ڈی (COPD) کی علامات: کشکپاچی، گھیرنگ، گھیرنگ کے بعد صرف، صرف کم کرنا سخت، سبزیں کھیلنے میں مشکل، سرکاری کھانے میں مشکل، کھانے کے بعد گھیرنگ، گھیرنگ کے بعد گھیرنگ۔
+Qwen/Qwen2.5-3B-Instruct,q44,ur,grounded,علامات سی او پی ڈی کی عام طور پر درمیانی عمر سے شروع ہوتی ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q45,en,closed_book,"COPD is typically diagnosed through a combination of medical history, physical examination, and lung function tests such as spirometry, which measures how much air the lungs can hold and how quickly they can expel air."
+Qwen/Qwen2.5-3B-Instruct,q45,en,grounded,"COPD is diagnosed by suspecting it based on typical symptoms and confirming it through a spirometry test, which assesses lung function."
+Qwen/Qwen2.5-3B-Instruct,q45,ur,closed_book,سی او پی ڈی کا تشخیص سبزی کے بیٹن میں چھوٹے چھوٹے بیٹن کے لگان سے کی جاتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q45,ur,grounded,سی او پی ڈی کا تشخیص اپسائرومیٹری سے آتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q46,en,closed_book,"COPD cannot be cured, but symptoms can be managed with medication, lifestyle changes, and oxygen therapy to improve quality of life."
+Qwen/Qwen2.5-3B-Instruct,q46,en,grounded,"No, COPD cannot be cured, but its symptoms can improve with certain measures."
+Qwen/Qwen2.5-3B-Instruct,q46,ur,closed_book,سی او پی ڈی کا مکمل علاج ممکن نہیں ہے، لیکن آسانی سے کچھ وقت میں حالت کو کم کرنے میں میں-suicide کا استعمال کیا جاسکتا ہے۔
+Qwen/Qwen2.5-3B-Instruct,q46,ur,grounded,سی اے پی ڈی کا مکمل علاج ممکن نہیں ہے۔
+Qwen/Qwen2.5-3B-Instruct,q47,en,closed_book,"The most important medicines for COPD typically include bronchodilators and inhaled corticosteroids, which help relax and open airways, and sometimes antibiotics and mucolytics as needed."
+Qwen/Qwen2.5-3B-Instruct,q47,en,grounded,"The most important medicines for COPD are bronchodilator inhalers, as they help relax and open the airways."
+Qwen/Qwen2.5-3B-Instruct,q47,ur,closed_book,سی اور پی کے لیے سب سے اہم دوائیں آب، شیرین فروشہ۔
+Qwen/Qwen2.5-3B-Instruct,q47,ur,grounded,برونکوڈائیلیٹر انہیلر سی او پی ڈی کے لیے سب سے اہم دوائیں ہیں۔
+Qwen/Qwen2.5-3B-Instruct,q48,en,closed_book,"Pulmonary rehabilitation for COPD includes exercise training, education about the disease, and counseling to help improve symptoms, enhance physical fitness, and increase the ability to perform daily activities."
+Qwen/Qwen2.5-3B-Instruct,q48,en,grounded,Pulmonary rehabilitation for COPD is a treatment that educates patients on breathing and exercise techniques to improve their condition.
+Qwen/Qwen2.5-3B-Instruct,q48,ur,closed_book,سی او پی ڈی کے لیے پلمونری ری ہیبلیٹیشن نیلائی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q48,ur,grounded,سی او پی ڈی کے لیے پلمونری ری ہیبلیٹیشن علاج کا ایک طور پر استعمال ہے۔
+Qwen/Qwen2.5-3B-Instruct,q49,en,closed_book,People with COPD are recommended to get the annual influenza vaccine and the pneumococcal vaccine to reduce the risk of respiratory infections that could exacerbate their condition.
+Qwen/Qwen2.5-3B-Instruct,q49,en,grounded,"People with COPD are recommended to get a flu vaccine every year, a pneumonia vaccine, and COVID-19 vaccines with up-to-date boosters."
+Qwen/Qwen2.5-3B-Instruct,q49,ur,closed_book,سی او پی ڈی مرض کے لیے سنگھنی ٹیکسین کی ویکسین کی جاتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q49,ur,grounded,سی او پی ڈی کے مریضوں کے لیے کووڈ-19 کی ویکسین لگائی جاتی ہے۔
+Qwen/Qwen2.5-3B-Instruct,q50,en,closed_book,"Yes, a person can have both asthma and COPD, as these are different chronic respiratory conditions but can coexist in the same individual."
+Qwen/Qwen2.5-3B-Instruct,q50,en,grounded,"Yes, a person can have both asthma and COPD as these conditions share some symptoms and it's possible to have co-occurrence of both."
+Qwen/Qwen2.5-3B-Instruct,q50,ur,closed_book,بله، ہمارے جسم کے لیے دمہ اور سی او پی ڈی دونوں کی ضرورت ہے۔
+Qwen/Qwen2.5-3B-Instruct,q50,ur,grounded,بله، ایک شخص کو دمہ اور سی او پی ڈی دونوں ہو سکتے ہیں۔
+microsoft/Phi-3.5-mini-instruct,q01,en,closed_book,"Common symptoms of seasonal flu include fever, cough, sore throat, runny or stuffy nose, muscle or body aches, headaches, and fatigue. Some individuals may also experience vomiting and diarrhea, though this is more common in children than adults."
+microsoft/Phi-3.5-mini-instruct,q01,en,grounded,"The common symptoms of seasonal flu include sudden onset fever, dry cough, headache, muscle and joint pain, feeling very unwell, sore throat, and a runny nose."
+microsoft/Phi-3.5-mini-instruct,q01,ur,closed_book,"1. اسکول کا اندازہ زیادہ ہو جاتا ہے۔
+2. بین دو سال کی توانائی اندازہ انداز کرتا ہے۔
+3. فلو کی نیولنگ وائر بڑھ اور اندازہ زیادہ ہو جاتا ہے۔
+4. فلو کی نیولنگ بار کا زیادہ اندازہ ہو جاتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q01,ur,grounded,"1. اچانک بخار و خشک کھانسی شروع ہوتا
+2. سر درد، پٹھوں اور جوڑوں کا درد
+3. گلے کی خراش و ناک بہنا
+4. شدید کمزوری است
+
+جواب:
+1. اچانک بخار و خشک کھانسی
+2. سر درد، پٹھوں اور جوڑوں کا درد
+3. گلے کی خراش و ناک بہنا
+4"
+microsoft/Phi-3.5-mini-instruct,q02,en,closed_book,"Flu symptoms typically begin 1 to 4 days after exposure, with the average being about 2 days. However, this can vary from person to person."
+microsoft/Phi-3.5-mini-instruct,q02,en,grounded,"Flu symptoms typically start about 2 days following exposure, although this period can vary from 1 to 4 days."
+microsoft/Phi-3.5-mini-instruct,q02,ur,closed_book,"1. فلو کی شروع بارہ دن بعد وائرس لگنے ہوتا ہے۔
+2. وائرس لگنے کے بارہ دن میں فلو شروع ہوتے ہیں۔
+3. فلو شروع وائرس لگنے کے بارہ دن میں ظاہر ہوتے ہیں۔
+4. وائرس لگنے کے بارہ دن فلو شروع کا اندازہ ہوتے ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q02,ur,grounded,"1. فلو کی علامات شروع کے بعد 1 إلى 4 دن ہوتی ہے۔
+2. فلو کی علامات شروع کے بعد 1 إلى 4 دن کے باقی مدت ہوتے ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q03,en,closed_book,"The flu spreads primarily through respiratory droplets when an infected person coughs, sneezes, or talks. It can also be transmitted by touching surfaces contaminated with the virus and then touching the mouth, nose, or eyes. In some cases, it can spread by touching contaminated objects and then touching the face."
+microsoft/Phi-3.5-mini-instruct,q03,en,grounded,"The flu spreads from person to person through droplets released when an infected person coughs or sneezes, and by touching hands that have come into contact with the virus. It also spreads rapidly in crowded environments like schools and nursing homes."
+microsoft/Phi-3.5-mini-instruct,q03,ur,closed_book,"1. فلو مردان کا مدد دیتا ہے۔
+2. دوسرے شخص کو فلو کے مدد کا استفادہ کرتا ہے۔
+3. فلو کا دوسرے شخص کے لئے مدد کا نسبہ ہے۔
+4. دوسرے شخص میں فلو کے مدد کا استفادہ کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q03,ur,grounded,"1. فلو کھانستا اور چھینکتا سے پھیلتا ہے دوسرے شخص کے قطروں میں۔
+2. فلو اسکولوں وائرس لگے ہاتھوں سے پھیلتا ہے دوسرے شخص کے نرسنگ ہومز پر۔"
+microsoft/Phi-3.5-mini-instruct,q04,en,closed_book,"Individuals at higher risk of severe illness from the flu include the elderly (typically those aged 65 and older), young children, pregnant women, and people with chronic health conditions such as asthma, diabetes, or heart disease. Additionally, those with weakened immune systems, such as people undergoing chemotherapy or those with HIV/AIDS, are also at increased risk."
+microsoft/Phi-3.5-mini-instruct,q04,en,grounded,"According to the WHO passage, pregnant women, children under 5, older people, individuals with chronic conditions, those with weakened immune systems, and health workers are at the highest risk of severe illness from the flu. These groups are considered more vulnerable due to their physiological or health status."
+microsoft/Phi-3.5-mini-instruct,q04,ur,closed_book,"1. فلو مریض کو زیادہ خطر رکھا جاتا ہے۔
+2. فلو کا بیماری بار برس کرتا ہے جو لوگوں کو زیادہ خطر رکھا جاتا ہے۔
+3. فلو کا بیماری لوگوں کو زیادہ خطر رکھا جاتا ہے۔
+4. فلو مریض کو لوگوں کو زیادہ خطر رکھا جاتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q04,ur,grounded,"1. 5 سال کے بچے واپسی بیماری خاص خطرہ کرتے ہیں۔
+2. بزرگ افراد و دل و پھیپھڑوں و گردوں بیماری خاص خطرہ کرتے ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q05,en,closed_book,"The flu vaccine is recommended annually, as flu viruses evolve and the vaccine composition is updated each year to match circulating strains. People at higher risk, such as the elderly or those with chronic health conditions, should consult their healthcare provider for the best timing."
+microsoft/Phi-3.5-mini-instruct,q05,en,grounded,"According to the WHO passage, a person should get the flu vaccine every year. This is because the protection it provides diminishes over time."
+microsoft/Phi-3.5-mini-instruct,q05,ur,closed_book,"1. فلو کی ویکسین کی عدد مربع محدود کرتا ہے۔
+2. فلو کی ویکسین کی قیمت بندی کرتا ہے کہ عدد کو دو تک کرتا ہے۔
+3. فلو کی ویکسین کی عدد باقی بندی کرتا ہے کہ دو باقی کا جواب ہے۔
+4. فلو کی ویکسین کی قیمت دو باقی کا مجموع ہے"
+microsoft/Phi-3.5-mini-instruct,q05,ur,grounded,"1. فلو کی ویکسین سال کے ساتھ کم ہو چاہتے ہیں۔
+2. لگوانی کے بعد فلو کی ویکسین کم ہو چاہتے ہیں۔
+3. لگوانی کے بعد فلو کی ویکسین کم ہو چاہتے ہیں۔
+4. لگوانی کے بعد فلو کی ویکسین کم ہو چاہتے ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q06,en,closed_book,"The following groups are recommended to get a flu vaccine annually:
+
+1. All individuals aged 6 months and older, with rare exceptions.
+2. Pregnant women, as it can protect both them and their newborns.
+3. People with chronic health conditions like asthma, diabetes, or heart disease.
+4. Healthcare workers, to prevent spreading the virus to vulnerable patients.
+5. Individuals aged 65 and older, due to their higher risk of complications.
+6. Residents of nursing homes and long-term care facilities.
+7. People with weakened immune systems, including those with HIV/AIDS, cancer, or organ transplants.
+8. People living with or caring for someone with a high risk of flu complications.
+9. Children aged 6 months to 8 years who have not yet received a flu vaccine, and need two doses in the first year.
+10. People who are"
+microsoft/Phi-3.5-mini-instruct,q06,en,grounded,"The groups recommended to get a yearly flu vaccine include pregnant women, children aged 6 months to 5 years, people over 65, individuals with chronic medical conditions, and health workers."
+microsoft/Phi-3.5-mini-instruct,q06,ur,closed_book,"1. ہر سال کا فلو ویکسین کی تشکیل کیا تمامی لوگوں معلومات رکھتے ہیں۔
+2. دینے والے کو فلو کی ویکسین کا تقریب نظر کرتے ہیں لوگوں کے ساتھ مشورہ دیتے ہیں۔
+3. ہر سال کا فلو کی ویکسین کا تشکیل واپسی کا تشکل دینے والے کو است"
+microsoft/Phi-3.5-mini-instruct,q06,ur,grounded,"1. 6 ماہ سے 5 سال کے بچوں کو ہر سال فلو کی ویکسین لگائے۔
+2. 65 سال کے افراد ویکسین لگائے۔"
+microsoft/Phi-3.5-mini-instruct,q07,en,closed_book,"Most cases of the flu are mild and can be managed at home with rest, hydration, and over-the-counter medications. However, high-risk individuals, such as the elderly, young children, pregnant women, and those with chronic health conditions, should seek medical treatment if they experience severe symptoms like difficulty breathing, persistent pain or pressure in the chest, sudden dizziness, confusion, or severe or persistent vomiting."
+microsoft/Phi-3.5-mini-instruct,q07,en,grounded,"According to the WHO passage, most people recover from the flu within about a week without medical care. Therefore, it implies that most people with flu do not necessarily need medical treatment. However, those with worsening symptoms should seek care."
+microsoft/Phi-3.5-mini-instruct,q07,ur,closed_book,"1. فلو کو کارکردگی کو بہتر کرتا ہے جو مریض کو علاج کے لئے ضروری ہوتا ہے۔
+2. کارکردگی کا توجہ مریض کو بہتری صحت و بہتری जوشن کا امکان داخلی کرتا ہے۔
+3. فلو کو کام کرنے کے لئے مریض کو مدد کی ضرورت ہوتی ہے، جو انسانی کار"
+microsoft/Phi-3.5-mini-instruct,q07,ur,grounded,"1. فلو کے بہت علاج کرنے کی ضرورت ہے۔
+2. رجوع کرنے والا مریضوں کو طبی کی استعمال کیا جاتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q08,en,closed_book,"Antiviral medications for the flu are typically prescribed for high-risk individuals such as the elderly, young children, pregnant women, and those with chronic health conditions like asthma, diabetes, or heart disease. It's also recommended for those who have severe flu symptoms or are at risk of flu-related complications. Always consult a healthcare provider for personalized advice."
+microsoft/Phi-3.5-mini-instruct,q08,en,grounded,"According to the WHO passage, antiviral medicine for the flu should be administered to people at high risk or with severe symptoms. This includes pregnant women, young children, individuals aged 65 or older, people with chronic illnesses, and those with weak immune systems."
+microsoft/Phi-3.5-mini-instruct,q08,ur,closed_book,"1. فلو کو ایک مددگار معاون کا تعامل کرنے دیں۔
+2. دوا کا درست تشکیل کریں کہ لوگوں کو دی جانی چاہیے۔
+3. فلو کو لوگوں کو دی جانی کرنے کے لئے دوا کا دعوت کرنے کا کار کرنے کے لئے مددگار کار کرنے کی ضرورت ہے۔
+4. دوا کا"
+microsoft/Phi-3.5-mini-instruct,q08,ur,grounded,"1. 65 سال اور زیادہ عمر کے افراد اینٹی وائرل دوا کرتے ہیں۔
+2. دائمی بیماریوں کے مریض اور کمزور مدافعتی نظام والے ایک فلو کے لیے اینٹی وائرل دوا کرتے ہیں۔
+3. چھوٹے بچے اینٹی وائرل دوا کرتے ہیں۔
+4. حاملہ خواتین ا"
+microsoft/Phi-3.5-mini-instruct,q09,en,closed_book,"A cough following the flu can last for several weeks, typically resolving within 3 to 8 weeks. However, the duration can vary depending on the individual's immune response and overall health. If the cough persists beyond this period or is accompanied by other concerning symptoms, it is advisable to consult a healthcare provider."
+microsoft/Phi-3.5-mini-instruct,q09,en,grounded,"According to the WHO passage, a cough caused by the flu can persist for two weeks or even longer."
+microsoft/Phi-3.5-mini-instruct,q09,ur,closed_book,"1. فلو کے بار کھانسی کم ہو گی۔
+2. فلو کے بعد کھانسی کم ہو جانے کا ناگذاری ہے۔
+3. فلو کے بعد کھانسی کمیتا ہو جانے کا ناگذاری ہے۔
+4. فلو کے بعد کھانسی کمیتا ہو جانے کا ناگذاری ہے۔"
+microsoft/Phi-3.5-mini-instruct,q09,ur,grounded,"2 ہفتے اور 3 ہفتے
+
+فلو کے بعد کھانسی 2 ہفتے اور 3 ہفتے تک رہ سکتی ہے۔
+
+فلو کے بعد کھانسی 2 ہفتے اور 3 ہفتے رکھا جاتے ہیں۔
+
+فلو کے بعد کھانسی 2 و 3 ہفتے تک رہ سکتے ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q10,en,closed_book,"Tuberculosis (TB) spreads primarily through the air when a person with active TB disease in their lungs coughs, sneezes, speaks, or sings, releasing droplets that contain Mycobacterium tuberculosis bacteria. People nearby may inhale these bacteria and become infected. It is not spread by touching surfaces or sharing food or drinks."
+microsoft/Phi-3.5-mini-instruct,q10,en,grounded,"Tuberculosis spreads through the air when individuals with the disease cough, sneeze, or spit. The bacteria responsible for the disease are transmitted during these actions."
+microsoft/Phi-3.5-mini-instruct,q10,ur,closed_book,"1. ٹی بی کا مدد ملتا ہے۔
+2. ٹی بی کا کار کرتا ہے۔
+3. ٹی بی کا مدد کار کرتا ہے۔
+4. ٹی بی کا مساعید کو دعم کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q10,ur,grounded,"1. ٹی بی کھانستا ہے۔
+2. ٹی بی تھوکتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q11,en,closed_book,"The symptoms of tuberculosis (TB) disease typically include a persistent cough that lasts more than three weeks, often with sputum that may be blood-streaked, chest pain, weakness or fatigue, weight loss, loss of appetite, fever, and night sweats. In advanced cases, TB can cause damage to the lungs and other organs, leading to more severe complications."
+microsoft/Phi-3.5-mini-instruct,q11,en,grounded,"The symptoms of TB disease include a persistent cough that may produce blood, chest pain, weakness, fatigue, weight loss, fever, and night sweats."
+microsoft/Phi-3.5-mini-instruct,q11,ur,closed_book,"1. دمای کا توانائی کا تراکنا ہونا
+2. باری کا توانائی کا تراکنا
+3. سائجہ کا توانائی کا تراکنا
+4. سائجہ کا درد کا زاغتانا
+
+تمامی اردو مختصرات آپ کی بیماری کا علامات دربارہ کرتے ہیں، منحصر کرتے ہیں اور بیماری کا کار کو ت"
+microsoft/Phi-3.5-mini-instruct,q11,ur,grounded,"ٹی بی کی کھانسی میں لمبے درد، کمزوری، تھکاوٹ، وزن کم ہونا ہیں۔
+
+ٹی بی کی کھانسی میں بخار و رات آنا شامل ہے۔"
+microsoft/Phi-3.5-mini-instruct,q12,en,closed_book,"Yes, tuberculosis (TB) is curable with a proper course of antibiotics over a period of several months. However, it requires strict adherence to the treatment regimen to prevent drug resistance and ensure complete eradication of the bacteria."
+microsoft/Phi-3.5-mini-instruct,q12,en,grounded,"Yes, according to the WHO passage, tuberculosis (TB) is curable as it can be treated with antibiotics. Without treatment, however, TB disease can be fatal."
+microsoft/Phi-3.5-mini-instruct,q12,ur,closed_book,"1. بی علاجی ٹی بھی معانی نہیں ہے۔
+2. ٹی کو علاج نہائی ہے۔
+3. ٹی علاجی طرف نہیں ہے۔
+4. ٹی علاج نہائی ہے۔"
+microsoft/Phi-3.5-mini-instruct,q12,ur,grounded,"1. ٹی بی سے بچانے میں علاج موجود ہے۔
+2. ٹی بی کا اینٹی بائیوٹکس سے علاج لیے ہے۔
+3. ٹی بی کو بغیر علاج لیا نہیں سکتا۔
+4. ٹی بی کا علاج لیے استعمال کرنے کے لئے ایک استعمال ہے۔"
+microsoft/Phi-3.5-mini-instruct,q13,en,closed_book,"The duration of tuberculosis (TB) treatment typically lasts for 6 to 9 months. The initial phase, which involves a combination of antibiotics, usually lasts for 2 to 3 months, while the continuation phase lasts for 4 to 7 months. However, the exact duration can vary based on the patient's condition and response to treatment."
+microsoft/Phi-3.5-mini-instruct,q13,en,grounded,"TB treatment lasts for 4 to 6 months, as per the WHO passage.
+
+The duration of TB treatment ranges from 4 to 6 months, according to the information provided by the World Health Organization (WHO)."
+microsoft/Phi-3.5-mini-instruct,q13,ur,closed_book,"1. ٹی بی کا معاون دینے کا عرصے تک چلتا ہے۔
+2. معاون کا دین کی تک پیشکار کرتا ہے۔
+3. دین کی تک پیشکار کرتا ہے کہ ٹی بی کا علاج کا مدد کرتا ہے۔
+4. معاون کا دین کی تک پیشکار کرتا ہے کہ ٹی بی کا سرخ کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q13,ur,grounded,"ٹی بی کا 4 إلى 6 ماه روزانہ علاج ضروری ہے۔
+
+ٹی بی کا علاج 4 إلى 6 ماه روزانہ کرتا ہے۔
+
+ٹی بی کا علاج 4 إلى 6 ماہ روزانہ کرنے مسئلہ کرتا ہے۔
+
+ٹی بی کا علاج 4 إلى 6 ماہ روزانہ ضروری ہے۔"
+microsoft/Phi-3.5-mini-instruct,q14,en,closed_book,"Stopping TB medication early can lead to drug resistance, treatment failure, relapse of the disease, and increased risk of spreading a potentially more dangerous strain of TB to others. It can also result in a longer and more complicated treatment process in the future."
+microsoft/Phi-3.5-mini-instruct,q14,en,grounded,"If someone stops their TB medicine early, the TB bacteria can become resistant to antibiotics. This resistance makes the treatment more difficult and can lead to a more severe or prolonged illness."
+microsoft/Phi-3.5-mini-instruct,q14,ur,closed_book,"1. کوئی ٹی بی چھوڑ دینے کا مخاطر ہوتا ہے۔
+2. جلد کی ضرر پہنچا سکتا ہے۔
+3. دوا استعمال کی بہترین انتظار کیا ہے۔
+4. کوئی ٹی بی کے لاط کی سلامت ضروری ہے۔"
+microsoft/Phi-3.5-mini-instruct,q14,ur,grounded,"1. ٹی بی کے بیکٹیریا اینٹی بائیوٹکس کے خلاف چھوڑ نہ سکتا۔
+2. ٹی بی کے دوا جلدی چھوڑ نہ سکتے۔"
+microsoft/Phi-3.5-mini-instruct,q15,en,closed_book,"The first-line medications commonly used to treat tuberculosis (TB) are Isoniazid, Rifampin, Ethambutol, and Pyrazinamide. These are part of a standard 6-month regimen known as Directly Observed Treatment, Short-course (DOTS)."
+microsoft/Phi-3.5-mini-instruct,q15,en,grounded,"The commonly used first-line medicines to treat TB are rifampicin, isoniazid, pyrazinamide, and ethambutol."
+microsoft/Phi-3.5-mini-instruct,q15,ur,closed_book,"1. بروترولز: بی کے درج کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی
+2. بی کے درج کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی کمی
+
+دونا کہا ہے کہ بی کے علاج کے لیے بروترولز"
+microsoft/Phi-3.5-mini-instruct,q15,ur,grounded,"1. رفیمپسن، آئسونیازڈ، پائرازینامائیڈ، اور ایتھمبیوٹول
+2. رفیمپسن، آئسونیازڈ، پائرازینامائیڈ، اور ایتھمبیوٹول کے علاج کے لیے
+
+(Note: The translations are provided in English for clarity, but the original request was for Urdu translations.)"
+microsoft/Phi-3.5-mini-instruct,q16,en,closed_book,"Yes, a person with a latent TB infection (no active disease) cannot spread the bacteria to others. However, if the infection progresses to active TB disease, it becomes contagious and can be transmitted through airborne particles."
+microsoft/Phi-3.5-mini-instruct,q16,en,grounded,"According to the WHO passage, people with TB infection typically feel well and are not contagious. Therefore, a person with TB infection but no disease is not likely to spread it to others. However, it's important to note that about 5 to 10 percent of infected individuals may eventually develop TB disease, which can be contagious."
+microsoft/Phi-3.5-mini-instruct,q16,ur,closed_book,"1. والا کا بیماری نہیں ہے۔
+2. دوسروں کو ٹی بی پھیلا ہوتے ہیں۔
+3. والا کا بیماری نہیں ہے، پھیلا کا ہونا مجھے مختلق ہو گی۔
+4. بیماری نہیں ہے، پھیلا دوسروں کے ساتھ ہو گی۔"
+microsoft/Phi-3.5-mini-instruct,q16,ur,grounded,"1. ٹی بی انفیکشن والے میں بھی بیماری نہیں ہو۔
+2. ٹی بی انفیکشن والے کو ٹی بی بیماری پھیلا دینے کا ٹھک 5-10 فیصد ہوتا ہے۔
+3. ٹی بی انفیکشن والے میں بھی بیماری نہیں ہو۔
+4. ٹی بی انفیکشن والے کو ٹی بی بیماری پھیل"
+microsoft/Phi-3.5-mini-instruct,q17,en,closed_book,"Individuals with weakened immune systems, such as those with HIV/AIDS, malnutrition, or diabetes, are more likely to develop tuberculosis (TB) disease. Additionally, people living in crowded conditions, those with a history of exposure to TB, and individuals who smoke or consume alcohol excessively also have a higher risk. Socioeconomic factors, such as poverty and lack of access to healthcare, can also increase the likelihood of developing TB."
+microsoft/Phi-3.5-mini-instruct,q17,en,grounded,"Children and individuals with diabetes, weakened immune systems (e.g., from HIV), undernutrition, tobacco users, and those who engage in harmful alcohol use are more likely to develop TB disease, according to the WHO passage."
+microsoft/Phi-3.5-mini-instruct,q17,ur,closed_book,"1. کون کے لوگوں کو بیماری کا مختلف سرکوں کے ساتھ معاون کرتے ہوئے زیادہ امکان ہوتا ہے۔
+2. بیماری کو دیکھانے والے کو بہتری امکان مدد کی مد کرتے ہیں۔
+3. بیماری کو دیکھانے والے کو دیگر مددگار کو مربوط کرتے ہیں، جو امکان"
+microsoft/Phi-3.5-mini-instruct,q17,ur,grounded,"1. بچوں و ذیابیطس کے نقصان کا زیادہ خطر ہوتا ہے۔
+2. تمباکو نوشی اور شراب نہائی کے استعمال کے بچوں و ذیابیطس کو ٹی بی کا خطر زیادہ ہوتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q18,en,closed_book,"The BCG (Bacillus Calmette-Guérin) vaccine primarily protects against tuberculosis (TB), particularly severe forms in children. It is less effective against pulmonary TB in adults but can prevent disseminated forms of the disease."
+microsoft/Phi-3.5-mini-instruct,q18,en,grounded,The BCG vaccine protects against TB deaths and serious forms of tuberculosis (TB) in babies and young children.
+microsoft/Phi-3.5-mini-instruct,q18,ur,closed_book,"1. بی سی جی ویکسین کا دیتا حفظ کرتا ہے۔
+2. دیتا بی سی جی ویکسین کے مختصر کردہ ہے۔
+3. دیتا بی سی جی کا تحفظ عمل کرتا ہے۔
+4. دیتا بی سی جی کے مختصر تحفظ کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q18,ur,grounded,"1. چھوٹے بچوں کو بی سی جی ویکسین سے تحفظ ہے۔
+2. بی سی جی ویکسین اموات کو روکتا ہے۔
+3. بچوں بی سی جی کی شدید اقسام سے بچاتا ہے۔
+4. بی سی جی ویکسین بچوں کو لگانے والے ہونے کا تحفظ کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q19,en,closed_book,"The symptoms of asthma typically include wheezing, shortness of breath, chest tightness, and coughing, especially at night or early in the morning. These symptoms can vary in intensity and frequency from person to person.
+
+Wheezing is a high-pitched whistling sound made while breathing, often heard during exhalation. Shortness of breath, or dyspnea, is the feeling of not being able to get enough air, which can be sudden and severe in an asthma attack. Chest tightness is a sensation of pressure or constriction in the chest area, often described as feeling like something is squeezing the chest. Coughing, particularly at night or early in the morning, can be persistent and may be triggered by allergens, cold air, exercise, or stress.
+
+Asthma symptoms can be intermittent or persistent, and their severity can vary from mild to life-threatening. It's"
+microsoft/Phi-3.5-mini-instruct,q19,en,grounded,"The symptoms of asthma include a persistent cough, especially worse at night, wheezing, shortness of breath, and a feeling of tightness in the chest. These symptoms can vary in intensity and may occur intermittently."
+microsoft/Phi-3.5-mini-instruct,q19,ur,closed_book,"1. دمہ کا صحت کا تقویم 
+2. دمہ کا نیوزلیک تاریخ 
+3. دمہ کا بدن کا حالت 
+4. دمہ کا عادت کا تقویم
+5. دمہ کا نیوزلیک تشویق
+6. دمہ کا نیوزلیک تشویق کا تأثیر
+7. دمہ کا نیوزلیک تشویق کا تحقیق
+8. دمہ کا نیوزلیک تشویق کا تقویم ک"
+microsoft/Phi-3.5-mini-instruct,q19,ur,grounded,"1. سانس میں سیٹی کی آواز بھی ہوتی ہے۔
+2. دمہ پھولنے والے جکڑن میں شامل ہے۔
+3. علامات ہلکی اور شدید کے بارے میں آتی ہوتی ہے۔
+4. دمہ کی علامات مسلسل کھانسی جو بڑھ جاتی ہے۔"
+microsoft/Phi-3.5-mini-instruct,q20,en,closed_book,"Asthma symptoms can be triggered by various factors including allergens (like pollen, dust mites, pet dander), respiratory infections, air pollution, smoke, strong odors, cold air, exercise, stress, and certain medications. Identifying and avoiding personal triggers is crucial for managing asthma."
+microsoft/Phi-3.5-mini-instruct,q20,en,grounded,"Asthma symptoms can be triggered by various factors such as colds, weather changes, dust, smoke, fumes, grass and tree pollen, animal fur and feathers, and strong soaps and perfumes, as outlined by the WHO."
+microsoft/Phi-3.5-mini-instruct,q20,ur,closed_book,"1. دمہ کا بدل کمی ہو سکتا ہے، ممدود کرنے کے لئے مدد کرتا ہے۔
+2. دمہ کا توانا استعمال کرنے کے لئے ضعف کرتا ہے، مدد کرتا ہے۔
+3. دمہ کا توانا استعمال کرنے کے لئے کم ہو سکتا ہے، مدد کرتا ہے۔
+4. دمہ کا کمی ہو سکتا ہے، مدد ک"
+microsoft/Phi-3.5-mini-instruct,q20,ur,grounded,"1. گرد و غبار
+2. دھواں
+3. پولن کے بال
+4. تیز صابن و خوشبوئیں
+
+جملہ:
+1. گرد و غبار بھڑکانے سے متعلق ہیں۔
+2. دھواں بھڑکانے کا علامہ ہے۔
+3. پولن کے بال بھڑکانے سے متصل ہیں۔
+4. تیز صابن و خوشبوئیں بھڑکانے کے معلو"
+microsoft/Phi-3.5-mini-instruct,q21,en,closed_book,"Asthma is a chronic condition characterized by inflammation and narrowing of the airways, which currently has no cure. However, it can be effectively managed with medications, lifestyle changes, and avoidance of triggers to control symptoms and improve quality of life."
+microsoft/Phi-3.5-mini-instruct,q21,en,grounded,"According to the WHO passage, asthma cannot be cured, but it can be managed and controlled with appropriate treatment."
+microsoft/Phi-3.5-mini-instruct,q21,ur,closed_book,"1. دمہ کا مکمل علاج مراجعہ کرنا منصوب ہے۔
+2. معاون مواد استعمال کرتے ہیں لکھائیں جو دمہ کا کارکردگی کا تقویم کرتے ہیں۔
+3. دمہ کا کارکردگی کو تحقیق کرتے ہیں لکھائیں تعداد وائر کی تقسیم کرتے ہیں اور مراجعہ کرتے ہی�"
+microsoft/Phi-3.5-mini-instruct,q21,ur,grounded,"1. دمہ کا مکمل علاج قابو میں رکھا جا سکتا۔
+2. علاج دمہ کا مکمل نہ ختم کرنے کے باوجوگ ہو۔
+3. دمہ کا مکمل علاج ممکن نہیں ہے۔
+4. علاج دمہ کا مکمل ختم نہائی ہے۔"
+microsoft/Phi-3.5-mini-instruct,q22,en,closed_book,"A reliever inhaler like salbutamol works by quickly relaxing the muscles around the airways, which helps to relieve symptoms of bronchoconstriction such as wheezing, coughing, and shortness of breath in conditions like asthma or chronic obstructive pulmonary disease (COPD). It is a fast-acting bronchodilator that provides immediate relief."
+microsoft/Phi-3.5-mini-instruct,q22,en,grounded,"A reliever inhaler like salbutamol opens the airways and helps to relieve asthma symptoms. It functions by relaxing the muscles around the airways, allowing for easier breathing."
+microsoft/Phi-3.5-mini-instruct,q22,ur,closed_book,"1. سالبیوٹامول دینے والے کا مدد کرتا ہے۔
+2. آرام کی مسائل پر مدد کرتا ہے۔
+3. سالبیوٹامول دینے والے کو انہیلر کا دعم کرتا ہے۔
+4. آرام کی بنیاد بنانے کے لئے سالبیوٹامول کا استعمال کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q22,ur,grounded,"1. سالبیوٹامول نالیوں آرام دیتا ہے۔
+2. سالبیوٹامول دمہ کو آرام دیتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q23,en,closed_book,"Steroid inhalers are used in asthma to reduce inflammation and swelling in the airways, decrease mucus production, and prevent asthma attacks by improving lung function and reducing the frequency and severity of symptoms. They are a form of corticosteroid medication that helps to control chronic asthma symptoms and prevent exacerbations."
+microsoft/Phi-3.5-mini-instruct,q23,en,grounded,"Steroid inhalers are used in asthma to reduce inflammation in the airways, which improves symptoms and lowers the risk of severe asthma attacks and death."
+microsoft/Phi-3.5-mini-instruct,q23,ur,closed_book,"1. دمہ اسٹیرائیڈ کا استعمال کرتے ہیں لاگ کی کار کرتے ہیں۔
+2. دمہ اسٹیرائیڈ کا استعمال کے لئے انہیلر کا تشکیل کرتے ہیں۔
+3. دمہ اسٹیرائیڈ کے استعمال میں انہیلر کا دور ہوتا ہے لاگ کی کام کرتے ہیں۔
+4. دمہ اسٹیرا"
+microsoft/Phi-3.5-mini-instruct,q23,ur,grounded,"1. دمہ اسٹیرائیڈ انہیلر سانس کا استعمال کرتے ہیں۔
+2. اسٹیرائیڈ انہیلر سانس کا دمہ کے شدید دوروں واقعا۔
+3. اسٹیرائیڈ انہیلر سانس دمہ کے موت کا خطرہ کم کرتے ہیں۔
+4. اسٹیرائیڈ انہیلر سانس کا نالیوں کم کرتے ہی�"
+microsoft/Phi-3.5-mini-instruct,q24,en,closed_book,"A spacer is a device that attaches to an inhaler, enhancing the delivery of medication to the lungs. It helps to ensure that more medication reaches the lungs rather than being deposited in the mouth or throat, improving the effectiveness of the treatment and reducing potential side effects. The spacer also makes it easier for patients, especially children and those with coordination difficulties, to use their inhaler correctly."
+microsoft/Phi-3.5-mini-instruct,q24,en,grounded,"A spacer is a device connected to an aerosol inhaler to assist in delivering medicine directly to the lungs. It is used because it helps ensure the medication reaches the lungs effectively, and a homemade spacer made from a plastic bottle can serve the same purpose as a purchased one."
+microsoft/Phi-3.5-mini-instruct,q24,ur,closed_book,"1. اسپیسر دیکھائی کرتا ہے، انہیلر کے معلومات کا استعمال کرتا۔
+2. اسپیسر کو انہیلر کے درست استعمال کرتا ہے لاگزیمی کے لئے۔
+3. اسپیسر انہیلر کے معلومات کے استعمال کے لحاظ سے عمل کرتا ہے۔
+4. اسپیسر انہیلر کے معلومات کو است"
+microsoft/Phi-3.5-mini-instruct,q24,ur,grounded,"1. اسپیسر ایروسول انہیلر کے ساتھ استعمال کرتا ہے۔
+2. اسپیسر انہیلر کے مدد کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q25,en,closed_book,"Several factors can increase the risk of developing asthma, including genetic predisposition, exposure to allergens (such as dust mites, pet dander, pollen, and mold), respiratory infections during childhood, air pollution, tobacco smoke exposure, obesity, and certain occupational hazards. A combination of these factors, along with environmental and lifestyle influences, can contribute to the likelihood of developing asthma."
+microsoft/Phi-3.5-mini-instruct,q25,en,grounded,"The risk of developing asthma is increased by having a family history of asthma, other allergies like eczema and hay fever, low birth weight or premature birth, exposure to tobacco smoke and air pollution, experiencing viral chest infections in early life, and being overweight."
+microsoft/Phi-3.5-mini-instruct,q25,ur,closed_book,"1. بڑھائی انفلوکس: دمہ کو بڑھائی انفلوکس کا خطرہ کرتا ہے جسے انفلوکس کا انفلوک کرتا ہے جو دمہ کو انسان کے دنیا کو برق کرتا ہے۔
+2. بڑھائی انفلوکس کا موجودیت: دمہ کو بڑھائی انفلوکس کا موجودیت کے ساتھ بہتری خطرہ کرتا"
+microsoft/Phi-3.5-mini-instruct,q25,ur,grounded,"1. تمباکو کے دھوئیں
+2. فضائی آلودگی
+3. سانس کے وائرل انفیکشن
+4. بچپن میں زیادہ وزن ہونے
+
+جواب:
+1. تمباکو کے دھوئیں
+2. فضائی آلودگی
+3. سانس کے وائرل انفیکشن
+4. بچپن میں زیادہ وزن ہونے"
+microsoft/Phi-3.5-mini-instruct,q26,en,closed_book,"An asthma attack is a sudden exacerbation of asthma symptoms, including wheezing, shortness of breath, chest tightness, and coughing, due to inflammation and constriction of the airways in the lungs. This can be triggered by various factors such as allergens, exercise, cold air, or respiratory infections, and it requires immediate management, often with quick-relief medications like bronchodilators."
+microsoft/Phi-3.5-mini-instruct,q26,en,grounded,"An asthma attack is a sudden and severe worsening of asthma symptoms, as described by the World Health Organization (WHO). It involves a rapid escalation of respiratory difficulties, often requiring immediate medical attention. The condition is characterized by symptoms such as difficulty breathing, coughing, and wheezing."
+microsoft/Phi-3.5-mini-instruct,q26,ur,closed_book,"1. دمہ صحت کی تقویم کرتا ہے۔
+2. دمہ کا مراقبت کرتا ہے لیے بھی معاون۔
+3. دمہ کا احساسات و عاملات کی تقویم کرتا ہے لیے بھی معاون۔
+4. دمہ کا کارکردگی و بدن کی تقویم کرتا ہے لیے بھی معاون۔"
+microsoft/Phi-3.5-mini-instruct,q26,ur,grounded,"1. دمہ کا شدید طور بڑھا۔
+2. دمہ کا علامات اچانک کرتا ہے۔
+3. دمہ کا بین شدہ کا تمام کرتا ہے۔
+4. دمہ کا شدانہ کا تشکیل کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q27,en,closed_book,"Pneumonia is caused by infections from various microorganisms such as bacteria, viruses, fungi, or parasites. The most common bacterial cause is Streptococcus pneumoniae. Viral pneumonia can be caused by influenza, respiratory syncytial virus (RSV), or SARS-CoV-2 (the virus responsible for COVID-19). Fungal pneumonia is less common and typically affects individuals with weakened immune systems. Environmental factors, smoking, and underlying health conditions can also increase the risk of developing pneumonia."
+microsoft/Phi-3.5-mini-instruct,q27,en,grounded,"Pneumonia can be caused by viruses, bacteria, or fungi. In children, Streptococcus pneumoniae (a bacterium) and respiratory syncytial virus (a virus) are the most common causes."
+microsoft/Phi-3.5-mini-instruct,q27,ur,closed_book,"1. دینگ مددگار نمونیا کا کار کرتا ہے۔
+2. معاون نمونیا صحت کی رعایت کرتا ہے۔
+3. دینگ کو صحت دعم کرتا ہے۔
+4. نمونیا صحت کی امنیت کار کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q27,ur,grounded,"1. نمونیا بچوں میں اسٹریپٹوکوکس وجہ ہے۔
+2. نمونیا بچوں میں وائرل وجہ ہے۔"
+microsoft/Phi-3.5-mini-instruct,q28,en,closed_book,"During pneumonia, the alveoli (air sacs) in the lungs become inflamed and filled with fluid or pus, impairing the exchange of oxygen and carbon dioxide. This leads to symptoms such as difficulty breathing, coughing, and fever. The infection can be caused by bacteria, viruses, or fungi, and it may require medical treatment, including antibiotics for bacterial infections."
+microsoft/Phi-3.5-mini-instruct,q28,en,grounded,"During pneumonia, the small air sacs in the lungs become filled with pus and fluid, causing breathing to become painful and decreasing the body's oxygen intake."
+microsoft/Phi-3.5-mini-instruct,q28,ur,closed_book,"1. نمونیا پھیپھڑوں کے دوران معاون کیا ہے۔
+2. نمونیا کے دوران پھیپھڑوں کے معاون کا دور ہے۔
+3. نمونیا کے دوران پھیپھڑوں کے دور معاون کیا ہے۔
+4. نمونیا کے دوران پھیپھڑوں کے دور معاون کے دور ہے۔"
+microsoft/Phi-3.5-mini-instruct,q28,ur,grounded,"1. نمونیا پھیپھڑوں کے اندر چھوٹی تھیلیاں بھر جاتا ہے۔
+2. نمونیا کے دوران پھیپھڑوں کے اندر آکسیجن کم کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q29,en,closed_book,"Bacterial pneumonia is typically treated with antibiotics to fight the infection, rest, and fluids to stay hydrated. In severe cases, hospitalization may be required for intravenous antibiotics and supportive care. It's important to complete the full course of prescribed antibiotics even if symptoms improve to ensure the infection is fully eradicated."
+microsoft/Phi-3.5-mini-instruct,q29,en,grounded,"Bacterial pneumonia is primarily treated with antibiotics, specifically using amoxicillin dispersible tablets as the first choice. Most cases can be managed with oral antibiotics, but severe cases may require hospital care."
+microsoft/Phi-3.5-mini-instruct,q29,ur,closed_book,"1. بیکٹیریا نمونیا کا درمیانی کارکردگی کیسے بھی ہوتا۔
+2. بیکٹیریا نمونیا کا صحت تعزیز کرتا ہے۔
+3. بیکٹیریا نمونیا کا بہتری بنانے کا معاہدہ کرتا ہے۔
+4. بیکٹیریا نمونیا کا بہتری صحت سے مربوط ہوتا۔"
+microsoft/Phi-3.5-mini-instruct,q29,ur,grounded,"1. بیکٹیریائی نمونیا کے علاج اینٹی بائیوٹکس سے جاتا ہے۔
+2. بیکٹیریائی نمونیا کے اسپتال میں داخلے کے ضرورت کا تبدیل کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q30,en,closed_book,"Pneumonia in children can be prevented through several measures:
+
+1. Vaccination: Ensure children receive recommended vaccines, such as the pneumococcal conjugate vaccine (PCV13) and the influenza vaccine, to protect against common pneumonia-causing pathogens.
+
+2. Good hygiene: Teach children proper handwashing techniques and encourage them to cover their mouths when coughing or sneezing to reduce the spread of respiratory infections.
+
+3. Healthy lifestyle: Encourage a balanced diet, regular physical activity, and adequate sleep to strengthen the immune system.
+
+4. Avoid secondhand smoke: Keep children away from environments with secondhand smoke, as it can increase their susceptibility to respiratory infections.
+
+5. Breastfeeding: Breastfeed infants exclusively for the first six months, as it provides essential nutrients"
+microsoft/Phi-3.5-mini-instruct,q30,en,grounded,"Pneumonia in children can be prevented through vaccination against pneumococcus, as stated in the WHO passage. Additionally, exclusive breastfeeding for the first 6 months, good nutrition, clean cooking stoves, and hand washing with soap also contribute to prevention."
+microsoft/Phi-3.5-mini-instruct,q30,ur,closed_book,"1. بچوں نمونیا کے ساتھ بچایا جاتے ہوئے۔
+2. نمونیا بچوں کو بچایا کرتا ہے۔
+3. نمونیا بچوں کو بچایا جانا ہے۔
+4. نمونیا بچوں کو بچایا کرنے کے لئے استعمال ہونا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q30,ur,grounded,"1. متن کے بچان نمونیا کے دودھ پلانا سے بچایا جاتا ہے۔
+2. بچان نمونیا کے صاف چولہے واپس کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q31,en,closed_book,"Warning signs of pneumonia in a young child may include persistent coughing, difficulty breathing or rapid breathing, fever, lethargy or irritability, poor feeding or refusal to eat, and wheezing or crackling sounds in the chest. If these symptoms are observed, it is crucial to seek medical attention promptly."
+microsoft/Phi-3.5-mini-instruct,q31,en,grounded,The warning signs of pneumonia in a young child include fast breathing and the lower chest wall pulling in during inhalation. These symptoms are observed in children under 5 years old who are experiencing a cough or difficulty breathing.
+microsoft/Phi-3.5-mini-instruct,q31,ur,closed_book,"1. نمونے کے بچے میں بدل کرنے کا خطرہ ہوں، اور اسکول کو بنانے کے لئے مختلف مواد کا استعمال کرنے کا خطرہ ہوں۔
+2. نمونے کے بچے میں اندازہ کرنے والے کو انتہان کرنے کا خطرہ ہوں، اور اسکول کو بنانے کے لئے مختلف مواد کا اس"
+microsoft/Phi-3.5-mini-instruct,q31,ur,grounded,"1. چھوٹے بچے سانس لینے کے نچلے حصے کا علامت ہے۔
+2. تیز سانس لینے چھوٹے بچے میں نمونیا کا علامت ہے۔
+3. چھوٹے بچے کھانسی میں نمونیا کا علامت ہے۔
+4. سانس لینے چھوٹے بچے نمونیا کا علامت ہے۔"
+microsoft/Phi-3.5-mini-instruct,q32,en,closed_book,"Several factors can increase a child's risk of developing pneumonia, including:
+
+1. Age: Infants and young children have immature immune systems, making them more susceptible.
+2. Exposure to secondhand smoke: Children exposed to secondhand smoke have a higher risk of respiratory infections, including pneumonia.
+3. Crowded living conditions: Living in overcrowded or unsanitary environments can increase exposure to infectious agents.
+4. Pre-existing health conditions: Children with chronic illnesses, such as asthma, cystic fibrosis, or heart disease, are more prone to pneumonia.
+5. Poor nutrition: Malnutrition can weaken a child's immune system, making them more vulnerable to infections.
+6. Lack of vaccinations: Vaccines, such as the pneumococcal and flu vaccines, can help prevent pneumonia."
+microsoft/Phi-3.5-mini-instruct,q32,en,grounded,"According to the WHO passage, children are more likely to get pneumonia due to risk factors such as malnutrition, lack of exclusive breastfeeding, exposure to HIV and measles, indoor smoke from inefficient cooking methods, crowded living conditions, and parental smoking."
+microsoft/Phi-3.5-mini-instruct,q32,ur,closed_book,"1. بچے کو سائجہ کے سوار کا استعمال کرتے ہوئے خطرہ بڑھ جاتا ہے۔
+2. بچے کو باری کرنے والے کو انداز کرتے ہوئے نمونیا کا خطرہ بڑھ جاتا ہے۔
+3. بچے کو باری کرنے والے کو انداز کرنے کے سوئے سرگرمی کا استعمال کرتے ہوئے نمونیا کا"
+microsoft/Phi-3.5-mini-instruct,q32,ur,grounded,"1. بچے کو غذائی کمی کا استعمال کرتے ہوئے نہیں پینا۔
+2. لکڑی یا اپلوں پر کھانا پکانے کا استعمال گھر کے اندر دھواں کا بنیاد پر خطرہ ہوتا۔
+3. گنجان گھر والدین کی تمباکو نوشی کا استعمال نمونیا کا خطرہ بڑھ جاتا۔
+4. ایچ آ"
+microsoft/Phi-3.5-mini-instruct,q33,en,closed_book,"Yes, pneumonia is a significant cause of death among children, particularly in low- and middle-income countries. It is the leading infectious cause of death in children under five years old globally, according to the World Health Organization (WHO). Vaccination and improved access to healthcare can help reduce these mortality rates."
+microsoft/Phi-3.5-mini-instruct,q33,en,grounded,"Yes, according to the WHO passage, pneumonia is the leading infectious cause of death in children worldwide, resulting in approximately 740,000 deaths in children under 5 in 2019."
+microsoft/Phi-3.5-mini-instruct,q33,ur,closed_book,"1. بچوں میں اموات کا مرحلہ بھی بناتا ہے کہ اس کا نمونے کا تعلق ہے۔
+2. اموات کی بڑی وجہ بچوں کی نمونے کا تعلق کرتا ہے کہ اس کا نمونے کا ترسی و تعلق ہے۔
+3. بچوں میں اموات کی بڑی وجہ نمونے کا تعلق کرتا ہے کہ اس کا"
+microsoft/Phi-3.5-mini-instruct,q33,ur,grounded,"1. نمونیا بچوں کی بڑی وجہ 7 لاکھ 40 ہزار اموات ہے۔
+2. 2019 میں نمونیا بچوں کی اموات کی بڑی وجہ 7 لاکھ 40 ہزار ہے۔"
+microsoft/Phi-3.5-mini-instruct,q34,en,closed_book,"Wheezing is more commonly associated with viral pneumonia, particularly in cases like influenza or respiratory syncytial virus (RSV) infections. Bacterial pneumonia, such as that caused by Streptococcus pneumoniae, typically presents with a productive cough and chest pain rather than wheezing. However, wheezing can occur in bacterial pneumonia if there is an associated bronchial involvement or if the patient has a pre-existing condition like asthma."
+microsoft/Phi-3.5-mini-instruct,q34,en,grounded,"Wheezing is more common in viral pneumonia than in bacterial pneumonia, according to the WHO passage. Therefore, wheezing is more frequently observed in cases of viral pneumonia."
+microsoft/Phi-3.5-mini-instruct,q34,ur,closed_book,"1. سیٹی کی آواز وائرل نمونیا سانس میں زیادہ ہوتا ہے۔
+2. بیکٹیریائی نمونیا سانس میں سیٹی کی آواز کم ہے۔
+3. سیٹی کی آواز وائرل نمونیا سانس میں زیادہ ہونے کا تبدیل ہے۔
+4. بیکٹیریائی نمونیا سانس میں سیٹی کی آوا"
+microsoft/Phi-3.5-mini-instruct,q34,ur,grounded,"1. سانس وائرل نمونیا سیٹی کی آواز میں زیادہ ہے۔
+2. سانس بیکٹیریائی نمونیا سیٹی کی آواز میں زیادہ نہیں۔"
+microsoft/Phi-3.5-mini-instruct,q35,en,closed_book,"COVID-19 is caused by the SARS-CoV-2 virus, which is a novel coronavirus that emerged in late 2019. It primarily spreads through respiratory droplets when an infected person coughs, sneezes, or talks. Transmission can also occur by touching surfaces contaminated with the virus and then touching the face."
+microsoft/Phi-3.5-mini-instruct,q35,en,grounded,"COVID-19 is caused by the SARS-CoV-2 virus, as stated in the WHO passage. This virus is responsible for the disease, leading to various symptoms and health complications."
+microsoft/Phi-3.5-mini-instruct,q35,ur,closed_book,"1. کووڈ-19 کا مراسلات کا نسبہ اور انتشار کا تأثیر
+2. کووڈ-19 کا اثر عملکران و مراقبت کیاج
+3. کووڈ-19 کا اثر صحتی مدد کیاج
+4. کووڈ-19 کا اثر اقتصادی و اجتماعی کا تأثیر
+5. کووڈ-19 کا اثر طلاق و انفصال کیاج
+6. کووڈ-19"
+microsoft/Phi-3.5-mini-instruct,q35,ur,grounded,"1. سارس-کوو-2 نامی ہوتا ہے۔
+2. کووڈ-19 سارس-کوو-2 کے نام سے ہوتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q36,en,closed_book,"The most common symptoms of COVID-19 include fever, cough, and shortness of breath. Other symptoms may include fatigue, muscle or body aches, loss of taste or smell, sore throat, congestion or runny nose, nausea or vomiting, and diarrhea. It's important to note that symptoms can vary widely among individuals."
+microsoft/Phi-3.5-mini-instruct,q36,en,grounded,"The most common symptoms of COVID-19 are fever, chills, and a sore throat. These symptoms are frequently reported by individuals infected with the virus."
+microsoft/Phi-3.5-mini-instruct,q36,ur,closed_book,"1. مراسم انتحاری: کووڈ-19 کے بارے میں مراسم انتحاری کا اہمیت افراد کو انتحار کرتے ہوئے اور انسانی بینائی کا تدهیر کرتے ہوئے است.
+2. انتحاری کا زیادہ احتمال: کووڈ-19 کے بارے میں انتحاری کا احتمال زیادہ ہو گئے, بارے می�"
+microsoft/Phi-3.5-mini-instruct,q36,ur,grounded,"1. کووڈ-19 کے بخار ہیں۔
+2. کووڈ-19 کے کپکپی ہیں۔
+3. کووڈ-19 کے گلے خراش ہیں۔
+4. کووڈ-19 کے سب سے علامات بخار، کپکپی، وہ گلے خراش ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q37,en,closed_book,"COVID-19 symptoms typically appear 2-14 days after exposure to the virus, with the average being around 4-5 days. Symptoms can last for several weeks, with most people recovering fully within 2 weeks, but some may experience prolonged symptoms, known as ""long COVID,"" which can last for months."
+microsoft/Phi-3.5-mini-instruct,q37,en,grounded,"COVID-19 symptoms typically appear 3 to 6 days after exposure and can last up to 10 days, sometimes extending beyond that period."
+microsoft/Phi-3.5-mini-instruct,q37,ur,closed_book,"1. کووڈ-19 کے لغنے کو 2020 کے دو دن بعد ظاہر ہوتے ہیں۔
+2. وائرس 2020 کے دو دن بعد میں رہے ہوئے۔"
+microsoft/Phi-3.5-mini-instruct,q37,ur,grounded,"3 إلى 6 دن بادھہ ہیں وائرس لگنے اور عموماً 10 دن رہتے ہیں۔
+
+3 إلى 10 دن بادھہ وائرس لگنے ہے اور رہتے ہیں۔
+
+3 إلى 10 دن بادھہ وائرس لگنے ہے اور رہتے ہیں۔
+
+3-10 دن بادھہ وائرس لگنے ہے اور رہتے ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q38,en,closed_book,"Yes, individuals who are asymptomatic can still spread COVID-19. Studies have shown that a significant portion of transmissions come from people who do not exhibit symptoms. This is why measures like mask-wearing and social distancing are recommended even for those who feel healthy."
+microsoft/Phi-3.5-mini-instruct,q38,en,grounded,"According to the WHO passage, people infected with the virus can indeed spread it even if they do not exhibit any symptoms. Therefore, individuals without symptoms can still transmit COVID-19."
+microsoft/Phi-3.5-mini-instruct,q38,ur,closed_book,"1. کارکردگی کو تبادل کرنے کا انحراف اور انتاسیو کے بارے میں تعداد کا زیادہ اثر لگا کرتے ہیں۔
+2. مراسلات کو انتظار کرنے کا توقع اور استرازیک کے بارے میں بدل کرنے کا زیادہ اثر لگا کرتے ہیں۔
+3. انتظار کو بہتری کرنے ک"
+microsoft/Phi-3.5-mini-instruct,q38,ur,grounded,"1. وائرس کے باوجود علامات کا نہ ہونا کہ کووڈ-19 پھیلا سکتے ہیں۔
+2. کووڈ-19 پھیلا کرتے ہونے کے بغیر وائرس علامات کا ظاہری نہ ہو۔
+3. کووڈ-19 پھیلا کرتے ہونے کے وائرس علامات کے بغیر ظاہر نہٹے ہیں۔
+4. وائرس علامات"
+microsoft/Phi-3.5-mini-instruct,q39,en,closed_book,"Individuals with underlying health conditions such as cardiovascular disease, diabetes, chronic respiratory disease, obesity, and immunocompromised states are at higher risk of severe COVID-19. Additionally, older adults, especially those over 65, are also at increased risk. Pregnant women may also face higher risks, although data is still being gathered on this demographic."
+microsoft/Phi-3.5-mini-instruct,q39,en,grounded,"Older adults, unvaccinated individuals, pregnant women, and people with conditions like high blood pressure, diabetes, obesity, chronic lung, heart, liver, or kidney disease, cancer, or weakened immune systems are at a higher risk of severe COVID-19.
+
+These groups are more vulnerable due to their age, lack of vaccination, pregnancy, and underlying health conditions."
+microsoft/Phi-3.5-mini-instruct,q39,ur,closed_book,"1. سنیں کوڈ-19 کا مراجات کا مختصر: سنیں کوڈ-19 کا مراجات کا زیادہ خطرہ.
+2. کوڈ-19 کا مختصر خطرہ: کوڈ-19 کا مختصر خطرہ زیادہ ہونا.
+3. مراجات کوڈ-19: مراجات کوڈ-19 زیادہ خطرہ ہے.
+4. کوڈ-19 مختصر خطرہ: کوڈ-19 مخت"
+microsoft/Phi-3.5-mini-instruct,q39,ur,grounded,"1. دل و جگر کی بیماری اور مدافعتی نظام کا مرکوز ہے۔
+2. بزرگ افراد ویکسین نہ لگوانے والے کو زیادہ خطرہ دینے کا اثر لگا۔"
+microsoft/Phi-3.5-mini-instruct,q40,en,closed_book,"Someone with COVID-19 should seek immediate medical care if they experience difficulty breathing, persistent chest pain or pressure, new confusion, inability to wake or stay awake, or bluish lips or face. These symptoms may indicate severe complications requiring urgent attention."
+microsoft/Phi-3.5-mini-instruct,q40,en,grounded,"Someone with COVID-19 should seek immediate medical care if they experience severe difficulty breathing, confusion, drowsiness, loss of consciousness, persistent chest pain or pressure, cold or bluish skin, or loss of speech or movement. These symptoms indicate a potentially life-threatening condition that requires urgent attention."
+microsoft/Phi-3.5-mini-instruct,q40,ur,closed_book,"1. کووڈ مریض کو مواد نیاز ہوں۔
+2. فوری طبی امداد لینی کرنے کے لئے مدد کی ضرورت ہے۔
+3. مریض کو سرعت سے دعم کرتا ہے۔
+4. لینی کرنے کے لئے مدد مریض کو انتی بار دینے کا موارد ہوتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q40,ur,grounded,"1. درد یا دباؤ کا ظاہر ہو جا تھا تو فوری طبی امداد کرنے کی ضرورت ہے۔
+2. جلد کا نیلی پڑتی ہونے کا ادامہ ہے تو موجودی کے طور پر طبی امداد لینے کی ضرورت ہے۔"
+microsoft/Phi-3.5-mini-instruct,q41,en,closed_book,"COVID-19 vaccines significantly reduce the risk of severe illness, hospitalization, and death. While vaccinated individuals can still contract and spread the virus, especially if they are infected shortly after vaccination, studies suggest that vaccines reduce transmission rates. Vaccinated people are less likely to have high viral loads, which is associated with higher transmission potential. However, no vaccine is 100% effective, and the degree of reduction in transmission can vary based on factors such as vaccine type, population coverage, and the presence of variants."
+microsoft/Phi-3.5-mini-instruct,q41,en,grounded,"COVID-19 vaccines do not completely stop vaccinated individuals from spreading the virus. While they offer protection against severe disease, hospitalization, and death, they have limited effect on transmission, meaning vaccinated people can still potentially spread the virus."
+microsoft/Phi-3.5-mini-instruct,q41,ur,closed_book,"1. کووڈ-19 کا وائرس لوگوں کو بڑھا ہے جو بہتری امنیت کا ضرورت کرتے ہیں۔
+2. وائرس کو کووڈ-19 کے معاہدے کو امنیت کی ترسی واپسی کرتے ہیں، جو لوگوں کو انتخاب کرتے ہیں۔
+3. وائرس کو کووڈ-19 کے معاہدے کو امنیت کا بنا"
+microsoft/Phi-3.5-mini-instruct,q41,ur,grounded,"1. کووڈ-19 کو وائرس پھیلانے سے لگوانے والے لوگوں رکھتے ہیں۔
+2. کووڈ-19 کو وائرس پھیلانے سے لگوانے والے بھی متاثر ہونے کا اثر ہے۔
+3. کووڈ-19 کو وائرس پھیلانے سے لگوانے والے موت کا اثر محدود ہے۔
+4. کووڈ-19 کو وائرس"
+microsoft/Phi-3.5-mini-instruct,q42,en,closed_book,"Long COVID, also known as post-acute sequelae of SARS-CoV-2 infection (PASC), refers to a range of symptoms and health problems that persist for weeks or months after the acute phase of COVID-19 has resolved. These can include fatigue, brain fog, shortness of breath, and other neurological and cardiovascular issues. The exact cause and mechanisms are still being researched, but it's believed to be related to the body's immune response and potential lingering effects of the virus."
+microsoft/Phi-3.5-mini-instruct,q42,en,grounded,"Long COVID, also known as post-COVID-19 condition, refers to the persistence of symptoms such as fatigue, muscle or joint pain, breathlessness, headaches, and cognitive difficulties after the initial COVID-19 infection has resolved. Approximately 6% of individuals infected with the virus experience this condition."
+microsoft/Phi-3.5-mini-instruct,q42,ur,closed_book,"1. لانگ کووڈ میں درست جواب ہے۔
+2. لانگ کووڈ کا موضوع ہے۔
+3. لانگ کووڈ کیا ہے، یہ درست مطابقت کرتا ہے۔
+4. لانگ کووڈ کیا ہے، یہ انفاق کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q42,ur,grounded,"1. لانگ کووڈ کیفیت سے مراد دشواری ہوتا۔
+2. لانگ کووڈ سب سے عام علامات تھکاوٹ اور سر درد کا مورد حاجہ ہے۔
+3. لانگ کووڈ سانس پھولنے وہاں دشواری ہوتا۔
+4. لانگ کووڈ کو 6 فیصد افراد دشواری ہوتے ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q43,en,closed_book,"The primary causes of Chronic Obstructive Pulmonary Disease (COPD) include long-term smoking, exposure to harmful pollutants or irritants (such as chemical fumes, dust, and air pollution), genetic factors (like alpha-1 antitrypsin deficiency), and a history of frequent respiratory infections during childhood. Secondary causes may involve occupational exposure to dust and chemicals, and living in areas with high levels of air pollution."
+microsoft/Phi-3.5-mini-instruct,q43,en,grounded,"The main causes of COPD, as stated in the WHO passage, are smoking and air pollution. Other contributing factors include second-hand smoke, smoke from burning wood, dung, or coal for cooking and heating, as well as exposure to dust, fumes, or chemicals at work."
+microsoft/Phi-3.5-mini-instruct,q43,ur,closed_book,"1. پی ڈی کا تعلق نقصان کا انحراف بڑی ہے۔
+2. پی ڈی کی مراقبت کے لئے انکار کرنے کا مشکل ہے۔
+3. پی ڈی کی درمیانی کارکردگی کو تعمیر کرنے کے لئے تعقد ہے۔
+4. پی ڈی کی کارکردگی کو درمیان دور کرنے کے لئے تعقد وجہ ہے۔"
+microsoft/Phi-3.5-mini-instruct,q43,ur,grounded,"1. سگریٹ کا دھواں وجوہات ہیں۔
+2. گرمی کے لیے لکڑی وجوہات ہیں۔
+3. کھانا پکانے وجوہات ہیں۔
+4. کام کی جگہ پر گرد وجوہات ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q44,en,closed_book,"The symptoms of Chronic Obstructive Pulmonary Disease (COPD) typically include shortness of breath, chronic cough, wheezing, chest tightness, and frequent respiratory infections. Over time, individuals may experience increased fatigue, weight loss, and reduced exercise tolerance. In advanced stages, COPD can lead to respiratory failure and other serious complications."
+microsoft/Phi-3.5-mini-instruct,q44,en,grounded,"The symptoms of COPD include difficulty breathing, a chronic cough that may produce phlegm, tiredness, and wheezing. These symptoms typically begin in mid-life."
+microsoft/Phi-3.5-mini-instruct,q44,ur,closed_book,"1. سی او پی ڈی کا صحت کا تقویم کرتے ہیں۔
+2. پی ڈی کی روزگاری کا تقویم کرتے ہیں جو سی او کا صحت کا تقویم کرتے ہیں۔
+3. سی او پی ڈی کا علامات کا تقویم کرتے ہیں۔
+4. پی ڈی کا سی او کا صحت کا تقویم کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q44,ur,grounded,"1. سی او پی ڈی کے سانس میں دشواری ہوتے ہیں۔
+2. سی او پی ڈی کے بلغم کے ساتھ علامات ہوتے ہیں۔
+3. سی او پی ڈی کے تھکاوٹ میں علامات ہوتے ہیں۔
+4. سی او پی ڈی کے سانس میں سیٹی آواز بھی آ سکتے ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q45,en,closed_book,"COPD is diagnosed through a combination of patient history, physical examination, and specific tests. The primary diagnostic tools include spirometry to measure lung function, chest X-rays or CT scans to visualize lung structure, and blood tests to rule out other conditions. A healthcare provider may also assess symptoms such as chronic cough, sputum production, and shortness of breath."
+microsoft/Phi-3.5-mini-instruct,q45,en,grounded,"COPD is diagnosed through the observation of typical symptoms and confirmed using spirometry, a test that assesses lung function."
+microsoft/Phi-3.5-mini-instruct,q45,ur,closed_book,"1. سی پی ڈی کا تشخیص کرتا ہے۔
+2. پی ڈی کا تشخیص مددگار کرتا ہے۔
+3. تشخیص سی پی ڈی کا معاون کرتا ہے۔
+4. مددگار سی پی ڈی کا تشخیص کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q45,ur,grounded,"1. سی او پی ڈی کا شبہ بنیاد پر ہے۔
+2. سی او اسپائرومیٹری کے تصدیق کے ساتھ شبہ ہے۔
+3. سی او سانس کا ایک ٹیسٹ ہے۔
+4. پھیپھڑوں کی کارکردگی ناپتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q46,en,closed_book,"COPD, or Chronic Obstructive Pulmonary Disease, is a chronic inflammatory lung disease that currently has no cure. However, its symptoms and progression can be managed with medication, lifestyle changes, pulmonary rehabilitation, and in some cases, surgery."
+microsoft/Phi-3.5-mini-instruct,q46,en,grounded,"According to the WHO passage, COPD cannot be cured. However, its symptoms can be managed and improved through certain measures like quitting smoking, avoiding air pollution, and getting vaccinated."
+microsoft/Phi-3.5-mini-instruct,q46,ur,closed_book,"1. پی ڈی کا مکمل علاج موفقیت کرتا ہے۔
+2. پی ڈی کی درمیانی دعم کا مدد منح کرتا ہے۔
+3. پی ڈی کا مکمل علاج پروڈکلیس کو انتخاب کرتا ہے۔
+4. پی ڈی کا مکمل علاج مرادہ کرتا ہے وہ انسانی کارکردگی کا تحسین کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q46,ur,grounded,"1. تمباکو نوشی چھوڑنے سے علامات بہتر ہو سکتا۔
+2. سی او پی ڈی مکمل نہیں ختم کرنے کے لئے فضائی آلودگی کا مرحلہ ہے۔
+
+جواب:
+1. تمباکو نوشی چھوڑنے سے علامات بہتر ہو سکتا۔
+2. پی ڈی مکمل نہیں ختم کرنے کے لئے فضائی آلو"
+microsoft/Phi-3.5-mini-instruct,q47,en,closed_book,"The most important medicines for COPD (Chronic Obstructive Pulmonary Disease) typically include:
+
+1. Bronchodilators: These medications, such as short-acting beta agonists (SABAs) and long-acting beta agonists (LABAs), help relax and open airways, making it easier to breathe.
+
+2. Inhaled corticosteroids (ICS): These anti-inflammatory medications reduce airway inflammation and help prevent exacerbations.
+
+3. Combination inhalers: These contain both a bronchodilator and an inhaled corticosteroid, providing both immediate relief and long-term control.
+
+4. Phosphodiesterase-4 inhibitors: Roflumilast is an example, which helps reduce inflammation and decrease the frequency of COPD exacerbations.
+
+5. Oxygen therapy: For patients with severe COPD"
+microsoft/Phi-3.5-mini-instruct,q47,en,grounded,"The most important medicines for COPD, according to the WHO passage, are bronchodilator inhalers. These medicines work by relaxing and opening the airways."
+microsoft/Phi-3.5-mini-instruct,q47,ur,closed_book,"1. اسکول کا استعمال
+2. پی ڈی کا تعداد کا تقسیم
+3. اسکول کے درست استعمال
+4. پی ڈی کے مرادفات
+5. اسکول کے مرادفات
+6. پی ڈی کے لیے اسکول کا توجہ
+7. پی ڈی کے لیے اسکول کا توجہ
+8. پی ڈی کے لیے اسکول کا تقسیم
+9. پی ڈی کے"
+microsoft/Phi-3.5-mini-instruct,q47,ur,grounded,"1. سی او پی ڈی کے برونکوڈائیلیٹر دوائیوں کو ڈھیلا کرتے ہیں۔
+2. پی ڈی کے سانس نالیوں کے برونکوڈائیلیٹر دوائیوں ہیں۔"
+microsoft/Phi-3.5-mini-instruct,q48,en,closed_book,"Pulmonary rehabilitation for COPD is a comprehensive program designed to improve the well-being and quality of life for individuals with chronic obstructive pulmonary disease. It typically includes exercise training, nutritional advice, education on managing symptoms, and counseling to help patients cope with the emotional aspects of living with a chronic lung condition. The goal is to enhance physical conditioning, reduce symptoms, improve health status, and promote long-term adherence to health-enhancing behaviors."
+microsoft/Phi-3.5-mini-instruct,q48,en,grounded,Pulmonary rehabilitation for COPD is a treatment program that focuses on teaching patients breathing and exercise techniques to manage their condition. It aims to improve their quality of life and increase their ability to perform daily activities.
+microsoft/Phi-3.5-mini-instruct,q48,ur,closed_book,"1. سی پلمونری ری کا مدد کیا ہے۔
+2. پلمونری ری سی کے صحت دعم کرتا ہے۔
+3. پلمونری ری سی کے لیے ہیبلیٹیشن کا مدد کرتا ہے۔
+4. سی کے لیے پلمونری ری ہیبلیٹیشن کا مدد کرتا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q48,ur,grounded,"1. پلمونری ری سی او پی ڈی کا علاج ہے۔
+2. پلمونری ری سی او سانس لینے کے طریقے سکھا ہے۔
+3. پلمونری ری سی او ورزش کے طریقے سکھا ہے۔
+4. پلمونری ری سی او سانس ورزش کے طریقے سکھا ہے۔"
+microsoft/Phi-3.5-mini-instruct,q49,en,closed_book,"For individuals with Chronic Obstructive Pulmonary Disease (COPD), the following vaccines are generally recommended to help prevent respiratory infections that can exacerbate their condition:
+
+1. Annual influenza vaccine: To protect against seasonal flu.
+2. Pneumococcal vaccines: PCV13 (Pneumococcal Conjugate Vaccine) and PPSV23 (Pneumococcal Polysaccharide Vaccine) to prevent pneumococcal diseases like pneumonia.
+3. COVID-19 vaccine: To protect against the SARS-CoV-2 virus, especially important given the higher risk of severe illness in COPD patients.
+
+It's essential for COPD patients to consult with their healthcare provider for personalized vaccination advice, as individual health status and local guidelines may influence vaccine recommendations."
+microsoft/Phi-3.5-mini-instruct,q49,en,grounded,"The recommended vaccines for people with COPD are the annual flu vaccine, pneumonia vaccine, and COVID-19 vaccines with current boosters."
+microsoft/Phi-3.5-mini-instruct,q49,ur,closed_book,"1. پی ڈی کا درجہ حاصل کا تقویم کریں۔
+2. مریضوں کے نیوز کے بارے میں مواقع کا تشخیص کریں۔
+3. مریضوں کے بارے میں مناسب درجہ حاصل کا دورکار کریں۔
+4. درجہ حاصل کا تکنیک کریں اور مریضوں کے بارے میں تعلق کریں۔"
+microsoft/Phi-3.5-mini-instruct,q49,ur,grounded,"1. سی او پی ڈی کے مریضوں کو کووڈ-19 کی ویکسین لگوانا۔
+2. نمونیا کے ویکسین کے ساتھ کووڈ-19 کی مشورہ دیا۔
+3. سی او کووڈ-19 کی ویکسین تجویز کرتے ہیں۔
+4. سی او مریضوں کو کووڈ-19 کی ویکسین لگوانے کا مشورہ دیتے ہی�"
+microsoft/Phi-3.5-mini-instruct,q50,en,closed_book,"Yes, a person can have both asthma and Chronic Obstructive Pulmonary Disease (COPD). These conditions are distinct but can coexist, particularly in individuals with a history of smoking or long-term exposure to lung irritants. Both conditions involve chronic inflammation and airflow obstruction, but they have different pathophysiological mechanisms and treatment approaches. It's important for individuals with both conditions to be managed by a healthcare professional."
+microsoft/Phi-3.5-mini-instruct,q50,en,grounded,"Yes, according to the WHO passage, a person can have both asthma and COPD, as they share similar symptoms."
+microsoft/Phi-3.5-mini-instruct,q50,ur,closed_book,"1. دمہ پی ڈی کا معاون دینا کرتا ہے لاگ کی کار کرتا ہے۔
+2. دمہ اور سی کا معاون دینا کرتا ہے لاگ کی کار کرتا ہے۔
+3. دمہ اور سی پی ڈی کا معاون دینا کرتا ہے لاگ کی کار کرتا ہے۔
+4. دمہ اور سی پی ڈی کا معاون دینا لاگ کی"
+microsoft/Phi-3.5-mini-instruct,q50,ur,grounded,"1. دمہ و سی او پی ڈی کا ملت ہے۔
+2. ایک شخص دمہ و سی او پی ڈی کے دونوں بیماری سکتا ہے۔"

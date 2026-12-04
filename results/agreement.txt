@@ -1,0 +1,13 @@
+garbled sentences per model x language x condition (garbled / checked):
+     Qwen2.5-3B-Instruct en closed_book: 0 / 6
+     Qwen2.5-3B-Instruct en grounded   : 0 / 8
+     Qwen2.5-3B-Instruct ur closed_book: 3 / 8
+     Qwen2.5-3B-Instruct ur grounded   : 0 / 5
+   Phi-3.5-mini-instruct en closed_book: 0 / 19
+   Phi-3.5-mini-instruct en grounded   : 0 / 17
+   Phi-3.5-mini-instruct ur closed_book: 15 / 17
+   Phi-3.5-mini-instruct ur grounded   : 0 / 20
+excluded 18 garbled sentences from agreement
+all: n= 82  agreement=61.0%  Cohen's kappa=0.22
+ en: n= 50  agreement=52.0%  Cohen's kappa=0.16
+ ur: n= 32  agreement=75.0%  Cohen's kappa=0.45

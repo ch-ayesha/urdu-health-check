@@ -76,6 +76,14 @@ def agreement(path):
     if h.empty:
         print("No human labels yet. Fill human_label with supported / unsupported / contradicted.")
         return
+    # sentences the annotator marked as garbled (unreadable Urdu) are reported apart
+    if "garbled" in h.columns:
+        g = h.garbled.fillna("").astype(str).str.strip().str.lower() == "yes"
+        print("garbled sentences per model x language x condition (garbled / checked):")
+        for k, d in h.groupby(["model", "lang", "condition"]):
+            print(f"  {short(k[0]):>22} {k[1]} {k[2]:<11}: {int(g[d.index].sum())} / {len(d)}")
+        print(f"excluded {int(g.sum())} garbled sentences from agreement")
+        h = h[~g]
     for name, d in [("all", h)] + list(h.groupby("lang")):
         acc = (d.human_label == d.nli_label).mean() * 100
         kappa = cohen_kappa_score(d.human_label, d.nli_label)
